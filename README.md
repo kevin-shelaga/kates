@@ -868,14 +868,29 @@ See [kates doctor](#kates-doctor).
 
 Requirements:
 
-- Go 1.27 or later (the version in `go.mod`), to build.
-- macOS or Linux. Windows is not supported in this release.
+- macOS or Linux, on Intel or ARM. Windows is not supported in this release.
+- Go 1.27 or later (the version in `go.mod`), only if you build from source.
 - A terminal with UTF-8 and at least 60 columns by 12 rows (80×24 or more
   for the full header).
 - For a real cluster: a kubeconfig with access to a cluster running Agent
   Substrate v1.0.0. The demo needs nothing.
 
-Build into `bin/kates`:
+Download a release: pick the archive for your system from the
+[releases page](https://github.com/kevin-shelaga/kates/releases), check it
+against `checksums.txt`, unpack it and put `kates` on your `PATH`:
+
+```sh
+tar -xzf kates_*_darwin_arm64.tar.gz
+mv kates ~/.local/bin/
+```
+
+Or install with Go:
+
+```sh
+go install github.com/kevin-shelaga/kates/cmd/kates@latest
+```
+
+Or build from a clone, into `bin/kates`:
 
 ```sh
 make build
