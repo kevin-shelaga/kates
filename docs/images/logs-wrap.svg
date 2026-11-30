@@ -1,0 +1,494 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="824" viewBox="0 0 1300 824">
+<rect x="0.5" y="0.5" width="1299" height="823" rx="10" fill="#0b0e14" stroke="#232a36"/>
+<path d="M0.5 36 V10.5 A10 10 0 0 1 10.5 0.5 H1289.5 A10 10 0 0 1 1299.5 10.5 V36 Z" fill="#141923"/>
+<line x1="0.5" y1="36" x2="1299.5" y2="36" stroke="#232a36"/>
+<circle cx="20" cy="18" r="6" fill="#ff5f57"/>
+<circle cx="40" cy="18" r="6" fill="#febc2e"/>
+<circle cx="60" cy="18" r="6" fill="#28c840"/>
+<text x="650" y="22.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#8b949e">kates — logs, wrapped with timestamps</text>
+<g shape-rendering="crispEdges">
+<rect x="29" y="772" width="63" height="19" fill="#0087ff"/>
+<rect x="101" y="772" width="72" height="19" fill="#0087ff"/>
+<rect x="182" y="772" width="54" height="19" fill="#ffaf00"/>
+</g>
+<path d="M24.5 192.5H29M24.5 192.5V202M29 192.5H38M38 192.5H47M47 192.5H56M56 192.5H65M65 192.5H74M74 192.5H83M83 192.5H92M92 192.5H101M101 192.5H110M110 192.5H119M119 192.5H128M128 192.5H137M137 192.5H146M146 192.5H155M155 192.5H164M164 192.5H173M173 192.5H182M182 192.5H191M191 192.5H200M200 192.5H209M209 192.5H218M218 192.5H227M227 192.5H236M236 192.5H245M245 192.5H254M254 192.5H263M263 192.5H272M272 192.5H281M281 192.5H290M290 192.5H299M299 192.5H308M308 192.5H317M317 192.5H326M326 192.5H335M335 192.5H344M344 192.5H353M353 192.5H362M362 192.5H371M371 192.5H380M380 192.5H389M389 192.5H398M398 192.5H407M407 192.5H416M416 192.5H425M425 192.5H434M434 192.5H443M443 192.5H452M452 192.5H461M461 192.5H470M821 192.5H830M830 192.5H839M839 192.5H848M848 192.5H857M857 192.5H866M866 192.5H875M875 192.5H884M884 192.5H893M893 192.5H902M902 192.5H911M911 192.5H920M920 192.5H929M929 192.5H938M938 192.5H947M947 192.5H956M956 192.5H965M965 192.5H974M974 192.5H983M983 192.5H992M992 192.5H1001M1001 192.5H1010M1010 192.5H1019M1019 192.5H1028M1028 192.5H1037M1037 192.5H1046M1046 192.5H1055M1055 192.5H1064M1064 192.5H1073M1073 192.5H1082M1082 192.5H1091M1091 192.5H1100M1100 192.5H1109M1109 192.5H1118M1118 192.5H1127M1127 192.5H1136M1136 192.5H1145M1145 192.5H1154M1154 192.5H1163M1163 192.5H1172M1172 192.5H1181M1181 192.5H1190M1190 192.5H1199M1199 192.5H1208M1208 192.5H1217M1217 192.5H1226M1226 192.5H1235M1235 192.5H1244M1244 192.5H1253M1253 192.5H1262M1262 192.5H1271M1271 192.5H1275.5M1275.5 192.5V202M24.5 202V221M1275.5 202V221M24.5 221V240M1275.5 221V240M24.5 240V259M1275.5 240V259M24.5 259V278M1275.5 259V278M24.5 278V297M1275.5 278V297M24.5 297V316M1275.5 297V316M24.5 316V335M1275.5 316V335M24.5 335V354M1275.5 335V354M24.5 354V373M1275.5 354V373M24.5 373V392M1275.5 373V392M24.5 392V411M1275.5 392V411M24.5 411V430M1275.5 411V430M24.5 430V449M1275.5 430V449M24.5 449V468M1275.5 449V468M24.5 468V487M1275.5 468V487M24.5 487V506M1275.5 487V506M24.5 506V525M1275.5 506V525M24.5 525V544M1275.5 525V544M24.5 544V563M1275.5 544V563M24.5 563V582M1275.5 563V582M24.5 582V601M1275.5 582V601M24.5 601V620M1275.5 601V620M24.5 620V639M1275.5 620V639M24.5 639V658M1275.5 639V658M24.5 658V677M1275.5 658V677M24.5 677V696M1275.5 677V696M24.5 696V715M1275.5 696V715M24.5 715V734M1275.5 715V734M24.5 734V753M1275.5 734V753M24.5 762.5H29M24.5 753V762.5M29 762.5H38M38 762.5H47M47 762.5H56M56 762.5H65M65 762.5H74M74 762.5H83M83 762.5H92M92 762.5H101M101 762.5H110M110 762.5H119M119 762.5H128M128 762.5H137M137 762.5H146M146 762.5H155M155 762.5H164M164 762.5H173M173 762.5H182M182 762.5H191M191 762.5H200M200 762.5H209M209 762.5H218M218 762.5H227M227 762.5H236M236 762.5H245M245 762.5H254M254 762.5H263M263 762.5H272M272 762.5H281M281 762.5H290M290 762.5H299M299 762.5H308M308 762.5H317M317 762.5H326M326 762.5H335M335 762.5H344M344 762.5H353M353 762.5H362M362 762.5H371M371 762.5H380M380 762.5H389M389 762.5H398M398 762.5H407M407 762.5H416M416 762.5H425M425 762.5H434M434 762.5H443M443 762.5H452M452 762.5H461M461 762.5H470M470 762.5H479M479 762.5H488M488 762.5H497M497 762.5H506M506 762.5H515M515 762.5H524M524 762.5H533M533 762.5H542M542 762.5H551M551 762.5H560M560 762.5H569M569 762.5H578M578 762.5H587M587 762.5H596M596 762.5H605M605 762.5H614M614 762.5H623M623 762.5H632M632 762.5H641M641 762.5H650M650 762.5H659M659 762.5H668M668 762.5H677M677 762.5H686M686 762.5H695M695 762.5H704M704 762.5H713M713 762.5H722M722 762.5H731M731 762.5H740M740 762.5H749M749 762.5H758M758 762.5H767M767 762.5H776M776 762.5H785M785 762.5H794M794 762.5H803M803 762.5H812M812 762.5H821M821 762.5H830M830 762.5H839M839 762.5H848M848 762.5H857M857 762.5H866M866 762.5H875M875 762.5H884M884 762.5H893M893 762.5H902M902 762.5H911M911 762.5H920M920 762.5H929M929 762.5H938M938 762.5H947M947 762.5H956M956 762.5H965M965 762.5H974M974 762.5H983M983 762.5H992M992 762.5H1001M1001 762.5H1010M1010 762.5H1019M1019 762.5H1028M1028 762.5H1037M1037 762.5H1046M1046 762.5H1055M1055 762.5H1064M1064 762.5H1073M1073 762.5H1082M1082 762.5H1091M1091 762.5H1100M1100 762.5H1109M1109 762.5H1118M1118 762.5H1127M1127 762.5H1136M1136 762.5H1145M1145 762.5H1154M1154 762.5H1163M1163 762.5H1172M1172 762.5H1181M1181 762.5H1190M1190 762.5H1199M1199 762.5H1208M1208 762.5H1217M1217 762.5H1226M1226 762.5H1235M1235 762.5H1244M1244 762.5H1253M1253 762.5H1262M1262 762.5H1271M1271 762.5H1275.5M1275.5 753V762.5" fill="none" stroke="#00ffff" stroke-width="1.3" stroke-linecap="square"/>
+<g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">
+<text x="20" y="64.5" fill="#ffaf00">Context:</text>
+<text x="119" y="64.5" fill="#ffffff" font-weight="700">demo</text>
+<text x="164" y="64.5" fill="#ffffff" font-weight="700">[RW]</text>
+<text x="353" y="64.5" fill="#e19ef5">&lt;0&gt;</text>
+<text x="389" y="64.5" fill="#c9d1d9">all</text>
+<text x="479" y="64.5" fill="#0087ff">&lt;s&gt;</text>
+<text x="515" y="64.5" fill="#c9d1d9">Autoscroll</text>
+<text x="686" y="64.5" fill="#0087ff">&lt;2-6&gt;</text>
+<text x="740" y="64.5" fill="#c9d1d9">1m</text>
+<text x="767" y="64.5" fill="#c9d1d9">5m</text>
+<text x="794" y="64.5" fill="#c9d1d9">15m</text>
+<text x="830" y="64.5" fill="#c9d1d9">30m</text>
+<text x="866" y="64.5" fill="#c9d1d9">1h</text>
+<text x="902" y="64.5" fill="#0087ff">&lt;esc&gt;</text>
+<text x="956" y="64.5" fill="#c9d1d9">Back</text>
+<text x="1100" y="64.5" fill="#ffaf00">_</text>
+<text x="1181" y="64.5" fill="#ffaf00">_</text>
+<text x="20" y="83.5" fill="#ffaf00">Identity:</text>
+<text x="119" y="83.5" fill="#ffffff" font-weight="700">demo</text>
+<text x="353" y="83.5" fill="#e19ef5">&lt;1&gt;</text>
+<text x="389" y="83.5" fill="#c9d1d9">research</text>
+<text x="479" y="83.5" fill="#0087ff">&lt;w&gt;</text>
+<text x="515" y="83.5" fill="#c9d1d9">Wrap</text>
+<text x="686" y="83.5" fill="#0087ff">&lt;m&gt;</text>
+<text x="722" y="83.5" fill="#c9d1d9">Mark</text>
+<text x="902" y="83.5" fill="#0087ff">&lt;?&gt;</text>
+<text x="938" y="83.5" fill="#c9d1d9">Help</text>
+<text x="1091" y="83.5" fill="#ffaf00">|</text>
+<text x="1109" y="83.5" fill="#ffaf00">|____</text>
+<text x="1163" y="83.5" fill="#ffaf00">_|</text>
+<text x="1190" y="83.5" fill="#ffaf00">|_</text>
+<text x="1217" y="83.5" fill="#ffaf00">___</text>
+<text x="1253" y="83.5" fill="#ffaf00">___</text>
+<text x="20" y="102.5" fill="#ffaf00">Atespace:</text>
+<text x="119" y="102.5" fill="#ffffff" font-weight="700">support</text>
+<text x="353" y="102.5" fill="#e19ef5">&lt;2&gt;</text>
+<text x="389" y="102.5" fill="#ffffff" font-weight="700" text-decoration="underline">support</text>
+<text x="479" y="102.5" fill="#0087ff">&lt;t&gt;</text>
+<text x="515" y="102.5" fill="#c9d1d9">Timestamps</text>
+<text x="686" y="102.5" fill="#0087ff">&lt;c&gt;</text>
+<text x="722" y="102.5" fill="#c9d1d9">Copy</text>
+<text x="902" y="102.5" fill="#0087ff">&lt;q&gt;</text>
+<text x="938" y="102.5" fill="#c9d1d9">Quit</text>
+<text x="1091" y="102.5" fill="#ffaf00">|</text>
+<text x="1109" y="102.5" fill="#ffaf00">/</text>
+<text x="1127" y="102.5" fill="#ffaf00">/</text>
+<text x="1145" y="102.5" fill="#ffaf00">_`</text>
+<text x="1172" y="102.5" fill="#ffaf00">|</text>
+<text x="1199" y="102.5" fill="#ffaf00">_/</text>
+<text x="1226" y="102.5" fill="#ffaf00">-_|_-&lt;</text>
+<text x="20" y="121.5" fill="#ffaf00">Kates:</text>
+<text x="119" y="121.5" fill="#ffffff" font-weight="700">dev</text>
+<text x="479" y="121.5" fill="#0087ff">&lt;f&gt;</text>
+<text x="515" y="121.5" fill="#c9d1d9">FullScreen</text>
+<text x="686" y="121.5" fill="#0087ff">&lt;shift+c&gt;</text>
+<text x="776" y="121.5" fill="#c9d1d9">Clear</text>
+<text x="1091" y="121.5" fill="#ffaf00">|_\_\__,_|\__\___/__/</text>
+<text x="20" y="140.5" fill="#ffaf00">Substrate:</text>
+<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.0</text>
+<text x="479" y="140.5" fill="#0087ff">&lt;↑↓</text>
+<text x="515" y="140.5" fill="#0087ff">pgup/pgdn&gt;</text>
+<text x="614" y="140.5" fill="#c9d1d9">Scroll</text>
+<text x="686" y="140.5" fill="#0087ff">&lt;ctrl+s&gt;</text>
+<text x="767" y="140.5" fill="#c9d1d9">Save</text>
+<text x="20" y="159.5" fill="#ffaf00">Actors:</text>
+<text x="119" y="159.5" fill="#ffffff" font-weight="700">5</text>
+<text x="137" y="159.5" fill="#ffffff" font-weight="700">run</text>
+<text x="173" y="159.5" fill="#ffffff" font-weight="700">·</text>
+<text x="191" y="159.5" fill="#ffffff" font-weight="700">2</text>
+<text x="209" y="159.5" fill="#ffffff" font-weight="700">susp</text>
+<text x="254" y="159.5" fill="#ffffff" font-weight="700">·</text>
+<text x="272" y="159.5" fill="#ffffff" font-weight="700">1</text>
+<text x="290" y="159.5" fill="#ffffff" font-weight="700">crash</text>
+<text x="479" y="159.5" fill="#6e7681">&lt;←→&gt;</text>
+<text x="524" y="159.5" fill="#6e7681">Sideways</text>
+<text x="686" y="159.5" fill="#0087ff">&lt;shift+s&gt;</text>
+<text x="776" y="159.5" fill="#c9d1d9">Source</text>
+<text x="20" y="178.5" fill="#ffaf00">Status:</text>
+<text x="119" y="178.5" fill="#ffffff" font-weight="700">⟳</text>
+<text x="137" y="178.5" fill="#ffffff" font-weight="700">2s</text>
+<text x="479" y="178.5" fill="#0087ff">&lt;0/1&gt;</text>
+<text x="533" y="178.5" fill="#c9d1d9">Tail/Head</text>
+<text x="686" y="178.5" fill="#0087ff">&lt;shift+n&gt;</text>
+<text x="776" y="178.5" fill="#c9d1d9">Container</text>
+<text x="479" y="197.5" fill="#00ffff" font-weight="700">logs(support/frontend-0)</text>
+<text x="704" y="197.5" fill="#00ffff" font-weight="700">·</text>
+<text x="722" y="197.5" fill="#00ffff" font-weight="700">source</text>
+<text x="785" y="197.5" fill="#00ffff" font-weight="700">all</text>
+<text x="29" y="216.5" fill="#0087ff">Autoscroll:</text>
+<text x="128" y="216.5" fill="#87ff5f" font-weight="700">On</text>
+<text x="164" y="216.5" fill="#0087ff">FullScreen:</text>
+<text x="263" y="216.5" fill="#6e7681">Off</text>
+<text x="308" y="216.5" fill="#0087ff">Timestamps:</text>
+<text x="407" y="216.5" fill="#87ff5f" font-weight="700">On</text>
+<text x="443" y="216.5" fill="#0087ff">Wrap:</text>
+<text x="488" y="216.5" fill="#87ff5f" font-weight="700">On</text>
+<text x="29" y="235.5" fill="#87afaf">11:59:45.300</text>
+<text x="146" y="235.5" fill="#ff87ff" font-weight="700">main</text>
+<text x="191" y="235.5" fill="#5fafff" font-weight="700">DEBUG</text>
+<text x="245" y="235.5" fill="#949494">polling</text>
+<text x="317" y="235.5" fill="#949494">queue</text>
+<text x="371" y="235.5" fill="#afafff">seq</text>
+<text x="398" y="235.5" fill="#808080">=</text>
+<text x="407" y="235.5" fill="#ffaf5f">1038</text>
+<text x="452" y="235.5" fill="#afafff">depth</text>
+<text x="497" y="235.5" fill="#808080">=</text>
+<text x="506" y="235.5" fill="#ffaf5f">29</text>
+<text x="29" y="254.5" fill="#87afaf">11:59:46.000</text>
+<text x="146" y="254.5" fill="#87d7ff">lifecycle:</text>
+<text x="245" y="254.5" fill="#87d7ff">checkpoint</text>
+<text x="344" y="254.5" fill="#87d7ff">taken</text>
+<text x="398" y="254.5" fill="#afafff">seq</text>
+<text x="425" y="254.5" fill="#808080">=</text>
+<text x="434" y="254.5" fill="#ffaf5f">1039</text>
+<text x="29" y="273.5" fill="#87afaf">11:59:46.700</text>
+<text x="146" y="273.5" fill="#ff87ff" font-weight="700">main</text>
+<text x="191" y="273.5" fill="#ff0000" font-weight="700">ERROR</text>
+<text x="245" y="273.5" fill="#ff8787">upstream</text>
+<text x="326" y="273.5" fill="#ff8787">https://api.example.com/v1/research</text>
+<text x="650" y="273.5" fill="#ff8787">timed</text>
+<text x="704" y="273.5" fill="#ff8787">out</text>
+<text x="740" y="273.5" fill="#afafff">seq</text>
+<text x="767" y="273.5" fill="#808080">=</text>
+<text x="776" y="273.5" fill="#ffaf5f">1040</text>
+<text x="821" y="273.5" fill="#afafff">attempt</text>
+<text x="884" y="273.5" fill="#808080">=</text>
+<text x="893" y="273.5" fill="#ffaf5f">3</text>
+<text x="29" y="292.5" fill="#87afaf">11:59:47.400</text>
+<text x="146" y="292.5" fill="#5fd7ff" font-weight="700">sidecar-1</text>
+<text x="236" y="292.5" fill="#afafff">level</text>
+<text x="281" y="292.5" fill="#808080">=</text>
+<text x="290" y="292.5" fill="#00d787" font-weight="700">info</text>
+<text x="335" y="292.5" fill="#afafff">msg</text>
+<text x="362" y="292.5" fill="#808080">=</text>
+<text x="371" y="292.5" fill="#afd787">&quot;request</text>
+<text x="452" y="292.5" fill="#afd787">completed&quot;</text>
+<text x="551" y="292.5" fill="#afafff">seq</text>
+<text x="578" y="292.5" fill="#808080">=</text>
+<text x="587" y="292.5" fill="#ffaf5f">1041</text>
+<text x="632" y="292.5" fill="#afafff">method</text>
+<text x="686" y="292.5" fill="#808080">=</text>
+<text x="695" y="292.5" fill="#87d7ff">POST</text>
+<text x="740" y="292.5" fill="#afafff">path</text>
+<text x="776" y="292.5" fill="#808080">=</text>
+<text x="785" y="292.5" fill="#87d7ff">/v1/summaries/batch</text>
+<text x="965" y="292.5" fill="#afafff">status</text>
+<text x="1019" y="292.5" fill="#808080">=</text>
+<text x="1028" y="292.5" fill="#ffaf5f">200</text>
+<text x="1064" y="292.5" fill="#afafff">items</text>
+<text x="1109" y="292.5" fill="#808080">=</text>
+<text x="1118" y="292.5" fill="#ffaf5f">10</text>
+<text x="1145" y="292.5" fill="#afafff">user_agent</text>
+<text x="1235" y="292.5" fill="#808080">=</text>
+<text x="1244" y="292.5" fill="#afd787">&quot;ka</text>
+<text x="236" y="311.5" fill="#afd787">tes-demo/1.0</text>
+<text x="353" y="311.5" fill="#afd787">(+https://example.com/agents)&quot;</text>
+<text x="632" y="311.5" fill="#afafff">trace_id</text>
+<text x="704" y="311.5" fill="#808080">=</text>
+<text x="713" y="311.5" fill="#87d7ff">4bf92f3577b34da6a3ce929d0e0e4736</text>
+<text x="1010" y="311.5" fill="#afafff">span_id</text>
+<text x="1073" y="311.5" fill="#808080">=</text>
+<text x="1082" y="311.5" fill="#87d7ff">00f067aa0ba902b7</text>
+<text x="1235" y="311.5" fill="#afafff">note</text>
+<text x="236" y="330.5" fill="#808080">=</text>
+<text x="245" y="330.5" fill="#afd787">&quot;a</text>
+<text x="272" y="330.5" fill="#afd787">long</text>
+<text x="317" y="330.5" fill="#afd787">line,</text>
+<text x="371" y="330.5" fill="#afd787">for</text>
+<text x="407" y="330.5" fill="#afd787">wrapping</text>
+<text x="488" y="330.5" fill="#afd787">and</text>
+<text x="524" y="330.5" fill="#afd787">horizontal</text>
+<text x="623" y="330.5" fill="#afd787">scrolling&quot;</text>
+<text x="29" y="349.5" fill="#87afaf">11:59:48.100</text>
+<text x="146" y="349.5" fill="#ff87ff" font-weight="700">main</text>
+<text x="191" y="349.5" fill="#808080">{</text>
+<text x="200" y="349.5" fill="#afafff">&quot;level&quot;</text>
+<text x="263" y="349.5" fill="#808080">:</text>
+<text x="272" y="349.5" fill="#ff0000" font-weight="700">&quot;error&quot;</text>
+<text x="335" y="349.5" fill="#808080">,</text>
+<text x="344" y="349.5" fill="#afafff">&quot;msg&quot;</text>
+<text x="389" y="349.5" fill="#808080">:</text>
+<text x="398" y="349.5" fill="#afd787">&quot;tool</text>
+<text x="452" y="349.5" fill="#afd787">call</text>
+<text x="497" y="349.5" fill="#afd787">failed&quot;</text>
+<text x="560" y="349.5" fill="#808080">,</text>
+<text x="569" y="349.5" fill="#afafff">&quot;seq&quot;</text>
+<text x="614" y="349.5" fill="#808080">:</text>
+<text x="623" y="349.5" fill="#ffaf5f">1042</text>
+<text x="659" y="349.5" fill="#808080">,</text>
+<text x="668" y="349.5" fill="#afafff">&quot;tool&quot;</text>
+<text x="722" y="349.5" fill="#808080">:</text>
+<text x="731" y="349.5" fill="#afd787">&quot;search&quot;</text>
+<text x="803" y="349.5" fill="#808080">,</text>
+<text x="812" y="349.5" fill="#afafff">&quot;retry_in_ms&quot;</text>
+<text x="929" y="349.5" fill="#808080">:</text>
+<text x="938" y="349.5" fill="#ffaf5f">17</text>
+<text x="956" y="349.5" fill="#808080">,</text>
+<text x="965" y="349.5" fill="#afafff">&quot;error&quot;</text>
+<text x="1028" y="349.5" fill="#808080">:</text>
+<text x="1037" y="349.5" fill="#afd787">&quot;connection</text>
+<text x="1145" y="349.5" fill="#afd787">reset</text>
+<text x="1199" y="349.5" fill="#afd787">by</text>
+<text x="1226" y="349.5" fill="#afd787">peer&quot;</text>
+<text x="191" y="368.5" fill="#808080">}</text>
+<text x="29" y="387.5" fill="#87afaf">11:59:48.800</text>
+<text x="146" y="387.5" fill="#5fd7ff" font-weight="700">sidecar-1</text>
+<text x="236" y="387.5" fill="#808080" font-weight="700">TRACE</text>
+<text x="290" y="387.5" fill="#949494">span</text>
+<text x="335" y="387.5" fill="#949494">closed</text>
+<text x="398" y="387.5" fill="#afafff">seq</text>
+<text x="425" y="387.5" fill="#808080">=</text>
+<text x="434" y="387.5" fill="#ffaf5f">1043</text>
+<text x="479" y="387.5" fill="#afafff">dur</text>
+<text x="506" y="387.5" fill="#808080">=</text>
+<text x="515" y="387.5" fill="#949494">24µs</text>
+<text x="29" y="406.5" fill="#87afaf">11:59:49.500</text>
+<text x="146" y="406.5" fill="#87d7ff">lifecycle:</text>
+<text x="245" y="406.5" fill="#87d7ff">checkpoint</text>
+<text x="344" y="406.5" fill="#87d7ff">taken</text>
+<text x="398" y="406.5" fill="#afafff">seq</text>
+<text x="425" y="406.5" fill="#808080">=</text>
+<text x="434" y="406.5" fill="#ffaf5f">1044</text>
+<text x="29" y="425.5" fill="#87afaf">11:59:50.200</text>
+<text x="146" y="425.5" fill="#5fd7ff" font-weight="700">sidecar-1</text>
+<text x="236" y="425.5" fill="#00d787" font-weight="700">INFO</text>
+<text x="281" y="425.5" fill="#87d7ff">handled</text>
+<text x="353" y="425.5" fill="#87d7ff">request</text>
+<text x="425" y="425.5" fill="#afafff">seq</text>
+<text x="452" y="425.5" fill="#808080">=</text>
+<text x="461" y="425.5" fill="#ffaf5f">1045</text>
+<text x="506" y="425.5" fill="#afafff">path</text>
+<text x="542" y="425.5" fill="#808080">=</text>
+<text x="551" y="425.5" fill="#87d7ff">/v1/summaries</text>
+<text x="677" y="425.5" fill="#afafff">latency</text>
+<text x="740" y="425.5" fill="#808080">=</text>
+<text x="749" y="425.5" fill="#87d7ff">38ms</text>
+<text x="29" y="444.5" fill="#87afaf">11:59:50.900</text>
+<text x="146" y="444.5" fill="#ff87ff" font-weight="700">main</text>
+<text x="191" y="444.5" fill="#afafff">level</text>
+<text x="236" y="444.5" fill="#808080">=</text>
+<text x="245" y="444.5" fill="#00d787" font-weight="700">info</text>
+<text x="290" y="444.5" fill="#afafff">msg</text>
+<text x="317" y="444.5" fill="#808080">=</text>
+<text x="326" y="444.5" fill="#afd787">&quot;checkpoint</text>
+<text x="434" y="444.5" fill="#afd787">written&quot;</text>
+<text x="515" y="444.5" fill="#afafff">seq</text>
+<text x="542" y="444.5" fill="#808080">=</text>
+<text x="551" y="444.5" fill="#ffaf5f">1046</text>
+<text x="596" y="444.5" fill="#afafff">size</text>
+<text x="632" y="444.5" fill="#808080">=</text>
+<text x="641" y="444.5" fill="#87d7ff">5KiB</text>
+<text x="29" y="463.5" fill="#87afaf">11:59:51.600</text>
+<text x="146" y="463.5" fill="#5fd7ff" font-weight="700">sidecar-1</text>
+<text x="236" y="463.5" fill="#808080">{</text>
+<text x="245" y="463.5" fill="#afafff">&quot;level&quot;</text>
+<text x="308" y="463.5" fill="#808080">:</text>
+<text x="317" y="463.5" fill="#5fafff" font-weight="700">&quot;debug&quot;</text>
+<text x="380" y="463.5" fill="#808080">,</text>
+<text x="389" y="463.5" fill="#afafff">&quot;msg&quot;</text>
+<text x="434" y="463.5" fill="#808080">:</text>
+<text x="443" y="463.5" fill="#afd787">&quot;heartbeat&quot;</text>
+<text x="542" y="463.5" fill="#808080">,</text>
+<text x="551" y="463.5" fill="#afafff">&quot;seq&quot;</text>
+<text x="596" y="463.5" fill="#808080">:</text>
+<text x="605" y="463.5" fill="#ffaf5f">1047</text>
+<text x="641" y="463.5" fill="#808080">,</text>
+<text x="650" y="463.5" fill="#afafff">&quot;peers&quot;</text>
+<text x="713" y="463.5" fill="#808080">:</text>
+<text x="722" y="463.5" fill="#ffaf5f">12</text>
+<text x="740" y="463.5" fill="#808080">,</text>
+<text x="749" y="463.5" fill="#afafff">&quot;healthy&quot;</text>
+<text x="830" y="463.5" fill="#808080">:</text>
+<text x="839" y="463.5" fill="#d787d7">true</text>
+<text x="875" y="463.5" fill="#808080">}</text>
+<text x="29" y="482.5" fill="#87afaf">11:59:52.300</text>
+<text x="146" y="482.5" fill="#ff87ff" font-weight="700">main</text>
+<text x="191" y="482.5" fill="#ffd700" font-weight="700">WARN</text>
+<text x="236" y="482.5" fill="#ffd787">cache</text>
+<text x="290" y="482.5" fill="#ffd787">hit</text>
+<text x="326" y="482.5" fill="#ffd787">ratio</text>
+<text x="380" y="482.5" fill="#ffd787">below</text>
+<text x="434" y="482.5" fill="#ffd787">target</text>
+<text x="497" y="482.5" fill="#afafff">seq</text>
+<text x="524" y="482.5" fill="#808080">=</text>
+<text x="533" y="482.5" fill="#ffaf5f">1048</text>
+<text x="578" y="482.5" fill="#afafff">pct</text>
+<text x="605" y="482.5" fill="#808080">=</text>
+<text x="614" y="482.5" fill="#ffaf5f">19</text>
+<text x="29" y="501.5" fill="#87afaf">11:59:53.000</text>
+<text x="146" y="501.5" fill="#87d7ff">lifecycle:</text>
+<text x="245" y="501.5" fill="#87d7ff">checkpoint</text>
+<text x="344" y="501.5" fill="#87d7ff">taken</text>
+<text x="398" y="501.5" fill="#afafff">seq</text>
+<text x="425" y="501.5" fill="#808080">=</text>
+<text x="434" y="501.5" fill="#ffaf5f">1049</text>
+<text x="29" y="520.5" fill="#87afaf">11:59:53.700</text>
+<text x="146" y="520.5" fill="#ff87ff" font-weight="700">main</text>
+<text x="191" y="520.5" fill="#5fafff" font-weight="700">DEBUG</text>
+<text x="245" y="520.5" fill="#949494">polling</text>
+<text x="317" y="520.5" fill="#949494">queue</text>
+<text x="371" y="520.5" fill="#afafff">seq</text>
+<text x="398" y="520.5" fill="#808080">=</text>
+<text x="407" y="520.5" fill="#ffaf5f">1050</text>
+<text x="452" y="520.5" fill="#afafff">depth</text>
+<text x="497" y="520.5" fill="#808080">=</text>
+<text x="506" y="520.5" fill="#ffaf5f">33</text>
+<text x="29" y="539.5" fill="#87afaf">11:59:54.400</text>
+<text x="146" y="539.5" fill="#5fd7ff" font-weight="700">sidecar-1</text>
+<text x="236" y="539.5" fill="#ff0000" font-weight="700">ERROR</text>
+<text x="290" y="539.5" fill="#ff8787">upstream</text>
+<text x="371" y="539.5" fill="#ff8787">https://api.example.com/v1/research</text>
+<text x="695" y="539.5" fill="#ff8787">timed</text>
+<text x="749" y="539.5" fill="#ff8787">out</text>
+<text x="785" y="539.5" fill="#afafff">seq</text>
+<text x="812" y="539.5" fill="#808080">=</text>
+<text x="821" y="539.5" fill="#ffaf5f">1051</text>
+<text x="866" y="539.5" fill="#afafff">attempt</text>
+<text x="929" y="539.5" fill="#808080">=</text>
+<text x="938" y="539.5" fill="#ffaf5f">40</text>
+<text x="29" y="558.5" fill="#87afaf">11:59:55.100</text>
+<text x="146" y="558.5" fill="#ff87ff" font-weight="700">main</text>
+<text x="191" y="558.5" fill="#afafff">level</text>
+<text x="236" y="558.5" fill="#808080">=</text>
+<text x="245" y="558.5" fill="#00d787" font-weight="700">info</text>
+<text x="290" y="558.5" fill="#afafff">msg</text>
+<text x="317" y="558.5" fill="#808080">=</text>
+<text x="326" y="558.5" fill="#afd787">&quot;request</text>
+<text x="407" y="558.5" fill="#afd787">completed&quot;</text>
+<text x="506" y="558.5" fill="#afafff">seq</text>
+<text x="533" y="558.5" fill="#808080">=</text>
+<text x="542" y="558.5" fill="#ffaf5f">1052</text>
+<text x="587" y="558.5" fill="#afafff">method</text>
+<text x="641" y="558.5" fill="#808080">=</text>
+<text x="650" y="558.5" fill="#87d7ff">POST</text>
+<text x="695" y="558.5" fill="#afafff">path</text>
+<text x="731" y="558.5" fill="#808080">=</text>
+<text x="740" y="558.5" fill="#87d7ff">/v1/summaries/batch</text>
+<text x="920" y="558.5" fill="#afafff">status</text>
+<text x="974" y="558.5" fill="#808080">=</text>
+<text x="983" y="558.5" fill="#ffaf5f">200</text>
+<text x="1019" y="558.5" fill="#afafff">items</text>
+<text x="1064" y="558.5" fill="#808080">=</text>
+<text x="1073" y="558.5" fill="#ffaf5f">7</text>
+<text x="1091" y="558.5" fill="#afafff">user_agent</text>
+<text x="1181" y="558.5" fill="#808080">=</text>
+<text x="1190" y="558.5" fill="#afd787">&quot;kates-de</text>
+<text x="191" y="577.5" fill="#afd787">mo/1.0</text>
+<text x="254" y="577.5" fill="#afd787">(+https://example.com/agents)&quot;</text>
+<text x="533" y="577.5" fill="#afafff">trace_id</text>
+<text x="605" y="577.5" fill="#808080">=</text>
+<text x="614" y="577.5" fill="#87d7ff">4bf92f3577b34da6a3ce929d0e0e4736</text>
+<text x="911" y="577.5" fill="#afafff">span_id</text>
+<text x="974" y="577.5" fill="#808080">=</text>
+<text x="983" y="577.5" fill="#87d7ff">00f067aa0ba902b7</text>
+<text x="1136" y="577.5" fill="#afafff">note</text>
+<text x="1172" y="577.5" fill="#808080">=</text>
+<text x="1181" y="577.5" fill="#afd787">&quot;a</text>
+<text x="1208" y="577.5" fill="#afd787">long</text>
+<text x="1253" y="577.5" fill="#afd787">li</text>
+<text x="191" y="596.5" fill="#afd787">ne,</text>
+<text x="227" y="596.5" fill="#afd787">for</text>
+<text x="263" y="596.5" fill="#afd787">wrapping</text>
+<text x="344" y="596.5" fill="#afd787">and</text>
+<text x="380" y="596.5" fill="#afd787">horizontal</text>
+<text x="479" y="596.5" fill="#afd787">scrolling&quot;</text>
+<text x="29" y="615.5" fill="#87afaf">11:59:55.800</text>
+<text x="146" y="615.5" fill="#5fd7ff" font-weight="700">sidecar-1</text>
+<text x="236" y="615.5" fill="#808080">{</text>
+<text x="245" y="615.5" fill="#afafff">&quot;level&quot;</text>
+<text x="308" y="615.5" fill="#808080">:</text>
+<text x="317" y="615.5" fill="#ff0000" font-weight="700">&quot;error&quot;</text>
+<text x="380" y="615.5" fill="#808080">,</text>
+<text x="389" y="615.5" fill="#afafff">&quot;msg&quot;</text>
+<text x="434" y="615.5" fill="#808080">:</text>
+<text x="443" y="615.5" fill="#afd787">&quot;tool</text>
+<text x="497" y="615.5" fill="#afd787">call</text>
+<text x="542" y="615.5" fill="#afd787">failed&quot;</text>
+<text x="605" y="615.5" fill="#808080">,</text>
+<text x="614" y="615.5" fill="#afafff">&quot;seq&quot;</text>
+<text x="659" y="615.5" fill="#808080">:</text>
+<text x="668" y="615.5" fill="#ffaf5f">1053</text>
+<text x="704" y="615.5" fill="#808080">,</text>
+<text x="713" y="615.5" fill="#afafff">&quot;tool&quot;</text>
+<text x="767" y="615.5" fill="#808080">:</text>
+<text x="776" y="615.5" fill="#afd787">&quot;search&quot;</text>
+<text x="848" y="615.5" fill="#808080">,</text>
+<text x="857" y="615.5" fill="#afafff">&quot;retry_in_ms&quot;</text>
+<text x="974" y="615.5" fill="#808080">:</text>
+<text x="983" y="615.5" fill="#ffaf5f">14</text>
+<text x="1001" y="615.5" fill="#808080">,</text>
+<text x="1010" y="615.5" fill="#afafff">&quot;error&quot;</text>
+<text x="1073" y="615.5" fill="#808080">:</text>
+<text x="1082" y="615.5" fill="#afd787">&quot;connection</text>
+<text x="1190" y="615.5" fill="#afd787">reset</text>
+<text x="1244" y="615.5" fill="#afd787">by</text>
+<text x="236" y="634.5" fill="#afd787">peer&quot;</text>
+<text x="281" y="634.5" fill="#808080">}</text>
+<text x="29" y="653.5" fill="#87afaf">11:59:56.500</text>
+<text x="146" y="653.5" fill="#87d7ff">lifecycle:</text>
+<text x="245" y="653.5" fill="#87d7ff">checkpoint</text>
+<text x="344" y="653.5" fill="#87d7ff">taken</text>
+<text x="398" y="653.5" fill="#afafff">seq</text>
+<text x="425" y="653.5" fill="#808080">=</text>
+<text x="434" y="653.5" fill="#ffaf5f">1054</text>
+<text x="29" y="672.5" fill="#87afaf">11:59:57.200</text>
+<text x="146" y="672.5" fill="#5fd7ff" font-weight="700">sidecar-1</text>
+<text x="236" y="672.5" fill="#808080" font-weight="700">TRACE</text>
+<text x="290" y="672.5" fill="#949494">span</text>
+<text x="335" y="672.5" fill="#949494">closed</text>
+<text x="398" y="672.5" fill="#afafff">seq</text>
+<text x="425" y="672.5" fill="#808080">=</text>
+<text x="434" y="672.5" fill="#ffaf5f">1055</text>
+<text x="479" y="672.5" fill="#afafff">dur</text>
+<text x="506" y="672.5" fill="#808080">=</text>
+<text x="515" y="672.5" fill="#949494">28µs</text>
+<text x="29" y="691.5" fill="#87afaf">11:59:57.900</text>
+<text x="146" y="691.5" fill="#ff87ff" font-weight="700">main</text>
+<text x="191" y="691.5" fill="#00d787" font-weight="700">INFO</text>
+<text x="236" y="691.5" fill="#87d7ff">handled</text>
+<text x="308" y="691.5" fill="#87d7ff">request</text>
+<text x="380" y="691.5" fill="#afafff">seq</text>
+<text x="407" y="691.5" fill="#808080">=</text>
+<text x="416" y="691.5" fill="#ffaf5f">1056</text>
+<text x="461" y="691.5" fill="#afafff">path</text>
+<text x="497" y="691.5" fill="#808080">=</text>
+<text x="506" y="691.5" fill="#87d7ff">/v1/summaries</text>
+<text x="632" y="691.5" fill="#afafff">latency</text>
+<text x="695" y="691.5" fill="#808080">=</text>
+<text x="704" y="691.5" fill="#87d7ff">35ms</text>
+<text x="29" y="710.5" fill="#87afaf">11:59:58.600</text>
+<text x="146" y="710.5" fill="#5fd7ff" font-weight="700">sidecar-1</text>
+<text x="236" y="710.5" fill="#afafff">level</text>
+<text x="281" y="710.5" fill="#808080">=</text>
+<text x="290" y="710.5" fill="#00d787" font-weight="700">info</text>
+<text x="335" y="710.5" fill="#afafff">msg</text>
+<text x="362" y="710.5" fill="#808080">=</text>
+<text x="371" y="710.5" fill="#afd787">&quot;checkpoint</text>
+<text x="479" y="710.5" fill="#afd787">written&quot;</text>
+<text x="560" y="710.5" fill="#afafff">seq</text>
+<text x="587" y="710.5" fill="#808080">=</text>
+<text x="596" y="710.5" fill="#ffaf5f">1057</text>
+<text x="641" y="710.5" fill="#afafff">size</text>
+<text x="677" y="710.5" fill="#808080">=</text>
+<text x="686" y="710.5" fill="#87d7ff">42KiB</text>
+<text x="29" y="729.5" fill="#87afaf">11:59:59.300</text>
+<text x="146" y="729.5" fill="#ff87ff" font-weight="700">main</text>
+<text x="191" y="729.5" fill="#808080">{</text>
+<text x="200" y="729.5" fill="#afafff">&quot;level&quot;</text>
+<text x="263" y="729.5" fill="#808080">:</text>
+<text x="272" y="729.5" fill="#5fafff" font-weight="700">&quot;debug&quot;</text>
+<text x="335" y="729.5" fill="#808080">,</text>
+<text x="344" y="729.5" fill="#afafff">&quot;msg&quot;</text>
+<text x="389" y="729.5" fill="#808080">:</text>
+<text x="398" y="729.5" fill="#afd787">&quot;heartbeat&quot;</text>
+<text x="497" y="729.5" fill="#808080">,</text>
+<text x="506" y="729.5" fill="#afafff">&quot;seq&quot;</text>
+<text x="551" y="729.5" fill="#808080">:</text>
+<text x="560" y="729.5" fill="#ffaf5f">1058</text>
+<text x="596" y="729.5" fill="#808080">,</text>
+<text x="605" y="729.5" fill="#afafff">&quot;peers&quot;</text>
+<text x="668" y="729.5" fill="#808080">:</text>
+<text x="677" y="729.5" fill="#ffaf5f">9</text>
+<text x="686" y="729.5" fill="#808080">,</text>
+<text x="695" y="729.5" fill="#afafff">&quot;healthy&quot;</text>
+<text x="776" y="729.5" fill="#808080">:</text>
+<text x="785" y="729.5" fill="#d787d7">true</text>
+<text x="821" y="729.5" fill="#808080">}</text>
+<text x="29" y="748.5" fill="#87afaf">12:00:00.000</text>
+<text x="146" y="748.5" fill="#87d7ff">lifecycle:</text>
+<text x="245" y="748.5" fill="#87d7ff">checkpoint</text>
+<text x="344" y="748.5" fill="#87d7ff">taken</text>
+<text x="398" y="748.5" fill="#afafff">seq</text>
+<text x="425" y="748.5" fill="#808080">=</text>
+<text x="434" y="748.5" fill="#ffaf5f">1059</text>
+<text x="29" y="786.5" fill="#1c2128">&lt;pulse&gt;</text>
+<text x="101" y="786.5" fill="#1c2128">&lt;actors&gt;</text>
+<text x="182" y="786.5" fill="#1c2128">&lt;logs&gt;</text>
+</g>
+</svg>

@@ -1,0 +1,482 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="824" viewBox="0 0 1300 824">
+<rect x="0.5" y="0.5" width="1299" height="823" rx="10" fill="#0b0e14" stroke="#232a36"/>
+<path d="M0.5 36 V10.5 A10 10 0 0 1 10.5 0.5 H1289.5 A10 10 0 0 1 1299.5 10.5 V36 Z" fill="#141923"/>
+<line x1="0.5" y1="36" x2="1299.5" y2="36" stroke="#232a36"/>
+<circle cx="20" cy="18" r="6" fill="#ff5f57"/>
+<circle cx="40" cy="18" r="6" fill="#febc2e"/>
+<circle cx="60" cy="18" r="6" fill="#28c840"/>
+<text x="650" y="22.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#8b949e">kates — help</text>
+<g shape-rendering="crispEdges">
+<rect x="38" y="221" width="252" height="19" fill="#00ffff"/>
+<rect x="29" y="772" width="63" height="19" fill="#ffaf00"/>
+</g>
+<rect x="209" y="221" width="9" height="19" fill="#1c2128"/>
+<rect x="1055" y="221" width="9" height="19" fill="#56c2d6"/>
+<rect x="1064" y="221" width="9" height="19" fill="#56c2d6"/>
+<rect x="1073" y="221" width="9" height="19" fill="#56c2d6"/>
+<rect x="1082" y="221" width="9" height="19" fill="#56c2d6"/>
+<rect x="209" y="240" width="9" height="19" fill="#6e7681"/>
+<rect x="1055" y="240" width="9" height="19" fill="#56c2d6"/>
+<rect x="209" y="259" width="9" height="19" fill="#f2545b"/>
+<rect x="1055" y="259" width="9" height="19" fill="#56c2d6"/>
+<rect x="137" y="335" width="9" height="19" fill="#56c2d6"/>
+<rect x="146" y="335" width="9" height="19" fill="#56c2d6"/>
+<rect x="155" y="335" width="9" height="19" fill="#56c2d6"/>
+<rect x="164" y="335" width="9" height="19" fill="#56c2d6"/>
+<rect x="173" y="335" width="9" height="19" fill="#56c2d6"/>
+<rect x="182" y="335" width="9" height="19" fill="#56c2d6"/>
+<rect x="191" y="335" width="9" height="19" fill="#56c2d6"/>
+<rect x="200" y="335" width="9" height="19" fill="#56c2d6"/>
+<rect x="209" y="335" width="9" height="19" fill="#56c2d6"/>
+<rect x="218" y="335" width="9" height="19" fill="#56c2d6"/>
+<rect x="227" y="335" width="9" height="19" fill="#56c2d6"/>
+<rect x="236" y="335" width="9" height="19" fill="#56c2d6"/>
+<rect x="245" y="335" width="9" height="19" fill="#56c2d6"/>
+<rect x="254" y="335" width="9" height="19" fill="#56c2d6"/>
+<rect x="263" y="335" width="9" height="19" fill="#56c2d6"/>
+<rect x="272" y="335" width="9" height="19" fill="#56c2d6"/>
+<rect x="281" y="335" width="9" height="19" fill="#56c2d6"/>
+<rect x="137" y="354" width="9" height="19" fill="#56c2d6"/>
+<rect x="146" y="354" width="9" height="19" fill="#56c2d6"/>
+<rect x="155" y="354" width="9" height="19" fill="#56c2d6"/>
+<rect x="164" y="354" width="9" height="19" fill="#56c2d6"/>
+<rect x="173" y="354" width="9" height="19" fill="#56c2d6"/>
+<rect x="182" y="354" width="9" height="19" fill="#56c2d6"/>
+<rect x="191" y="354" width="9" height="19" fill="#56c2d6"/>
+<rect x="200" y="354" width="9" height="19" fill="#56c2d6"/>
+<rect x="209" y="354" width="9" height="19" fill="#56c2d6"/>
+<rect x="218" y="354" width="9" height="19" fill="#56c2d6"/>
+<rect x="227" y="354" width="9" height="19" fill="#56c2d6"/>
+<rect x="236" y="354" width="9" height="19" fill="#56c2d6"/>
+<rect x="245" y="354" width="9" height="19" fill="#56c2d6"/>
+<rect x="254" y="354" width="9" height="19" fill="#56c2d6"/>
+<rect x="263" y="354" width="9" height="19" fill="#56c2d6"/>
+<rect x="272" y="354" width="9" height="19" fill="#56c2d6"/>
+<rect x="281" y="354" width="9" height="19" fill="#56c2d6"/>
+<path d="M299 59.5H299.5Q294.5 59.5 294.5 64.5V69M299 59.5H308M308 59.5H317M317 59.5H326M326 59.5H335M335 59.5H344M344 59.5H353M353 59.5H362M362 59.5H371M371 59.5H380M380 59.5H389M389 59.5H398M398 59.5H407M407 59.5H416M416 59.5H425M425 59.5H434M434 59.5H443M443 59.5H452M452 59.5H461M461 59.5H470M470 59.5H479M479 59.5H488M488 59.5H497M497 59.5H506M506 59.5H515M515 59.5H524M524 59.5H533M533 59.5H542M542 59.5H551M551 59.5H560M560 59.5H569M569 59.5H578M578 59.5H587M587 59.5H596M596 59.5H605M605 59.5H614M686 59.5H695M695 59.5H704M704 59.5H713M713 59.5H722M722 59.5H731M731 59.5H740M740 59.5H749M749 59.5H758M758 59.5H767M767 59.5H776M776 59.5H785M785 59.5H794M794 59.5H803M803 59.5H812M812 59.5H821M821 59.5H830M830 59.5H839M839 59.5H848M848 59.5H857M857 59.5H866M866 59.5H875M875 59.5H884M884 59.5H893M893 59.5H902M902 59.5H911M911 59.5H920M920 59.5H929M929 59.5H938M938 59.5H947M947 59.5H956M956 59.5H965M965 59.5H974M974 59.5H983M983 59.5H992M992 59.5H1001M1001 59.5H1000.5Q1005.5 59.5 1005.5 64.5V69M294.5 69V88M1005.5 69V88M294.5 88V107M1005.5 88V107M294.5 107V126M1005.5 107V126M294.5 126V145M1005.5 126V145M294.5 145V164M1005.5 145V164M294.5 164V183M1005.5 164V183M24.5 192.5H29M24.5 192.5V202M29 192.5H38M38 192.5H47M47 192.5H56M56 192.5H65M65 192.5H74M74 192.5H83M83 192.5H92M92 192.5H101M101 192.5H110M110 192.5H119M119 192.5H128M128 192.5H137M137 192.5H146M146 192.5H155M155 192.5H164M164 192.5H173M173 192.5H182M182 192.5H191M191 192.5H200M200 192.5H209M209 192.5H218M218 192.5H227M227 192.5H236M236 192.5H245M245 192.5H254M254 192.5H263M263 192.5H272M272 192.5H281M281 192.5H290M294.5 183V202M1005.5 183V202M1010 192.5H1019M1019 192.5H1028M1028 192.5H1037M1037 192.5H1046M1046 192.5H1055M1055 192.5H1064M1064 192.5H1073M1073 192.5H1082M1082 192.5H1091M1091 192.5H1100M1100 192.5H1109M1109 192.5H1118M1118 192.5H1127M1127 192.5H1136M1136 192.5H1145M1145 192.5H1154M1154 192.5H1163M1163 192.5H1172M1172 192.5H1181M1181 192.5H1190M1190 192.5H1199M1199 192.5H1208M1208 192.5H1217M1217 192.5H1226M1226 192.5H1235M1235 192.5H1244M1244 192.5H1253M1253 192.5H1262M1262 192.5H1271M1271 192.5H1275.5M1275.5 192.5V202M24.5 202V221M38 211.5H47M294.5 202V221M1005.5 202V221M1010 211.5H1019M1019 211.5H1028M1028 211.5H1037M1037 211.5H1046M1046 211.5H1055M1055 211.5H1064M1064 211.5H1073M1073 211.5H1082M1082 211.5H1091M1091 211.5H1100M1100 211.5H1109M1109 211.5H1118M1118 211.5H1127M1127 211.5H1136M1136 211.5H1145M1145 211.5H1154M1154 211.5H1163M1163 211.5H1172M1172 211.5H1181M1181 211.5H1190M1190 211.5H1199M1199 211.5H1208M1208 211.5H1217M1217 211.5H1226M1226 211.5H1235M1235 211.5H1244M1244 211.5H1253M1253 211.5H1262M1262 211.5H1266.5M1266.5 211.5V221M1275.5 202V221M24.5 221V240M33.5 221V240M294.5 221V240M1005.5 221V240M1266.5 221V240M1275.5 221V240M24.5 240V259M33.5 240V259M294.5 240V259M1005.5 240V259M1266.5 240V259M1275.5 240V259M24.5 259V278M33.5 259V278M294.5 259V278M1005.5 259V278M1266.5 259V278M1275.5 259V278M24.5 278V297M33.5 278V297M294.5 278V297M1005.5 278V297M1266.5 278V297M1275.5 278V297M24.5 297V316M38 306.5H47M47 306.5H56M56 306.5H65M65 306.5H74M74 306.5H83M83 306.5H92M92 306.5H101M101 306.5H110M110 306.5H119M119 306.5H128M128 306.5H137M137 306.5H146M146 306.5H155M155 306.5H164M164 306.5H173M173 306.5H182M182 306.5H191M191 306.5H200M200 306.5H209M209 306.5H218M218 306.5H227M227 306.5H236M236 306.5H245M245 306.5H254M254 306.5H263M263 306.5H272M272 306.5H281M281 306.5H290M294.5 297V316M1005.5 297V316M1010 306.5H1019M1019 306.5H1028M1028 306.5H1037M1037 306.5H1046M1046 306.5H1055M1055 306.5H1064M1064 306.5H1073M1073 306.5H1082M1082 306.5H1091M1091 306.5H1100M1100 306.5H1109M1109 306.5H1118M1118 306.5H1127M1127 306.5H1136M1136 306.5H1145M1145 306.5H1154M1154 306.5H1163M1163 306.5H1172M1172 306.5H1181M1181 306.5H1190M1190 306.5H1199M1199 306.5H1208M1208 306.5H1217M1217 306.5H1226M1226 306.5H1235M1235 306.5H1244M1244 306.5H1253M1253 306.5H1262M1262 306.5H1266.5M1266.5 297V306.5M1275.5 297V316M24.5 316V335M33.5 325.5H38M33.5 325.5V335M38 325.5H47M227 325.5H236M236 325.5H245M245 325.5H254M254 325.5H263M263 325.5H272M272 325.5H281M281 325.5H290M294.5 316V335M1005.5 316V335M1082 325.5H1091M1091 325.5H1100M1100 325.5H1109M1109 325.5H1118M1118 325.5H1127M1127 325.5H1136M1136 325.5H1145M1145 325.5H1154M1154 325.5H1163M1163 325.5H1172M1172 325.5H1181M1181 325.5H1190M1190 325.5H1199M1199 325.5H1208M1208 325.5H1217M1217 325.5H1226M1226 325.5H1235M1235 325.5H1244M1244 325.5H1253M1253 325.5H1262M1262 325.5H1266.5M1266.5 325.5V335M1275.5 316V335M24.5 335V354M33.5 335V354M294.5 335V354M1005.5 335V354M1266.5 335V354M1275.5 335V354M24.5 354V373M33.5 354V373M294.5 354V373M1005.5 354V373M1266.5 354V373M1275.5 354V373M24.5 373V392M33.5 373V392M294.5 373V392M1005.5 373V392M1266.5 373V392M1275.5 373V392M24.5 392V411M33.5 392V411M294.5 392V411M1005.5 392V411M1266.5 392V411M1275.5 392V411M24.5 411V430M33.5 411V430M294.5 411V430M1005.5 411V430M1266.5 411V430M1275.5 411V430M24.5 430V449M33.5 430V449M294.5 430V449M1005.5 430V449M1266.5 430V449M1275.5 430V449M24.5 449V468M33.5 449V468M294.5 449V468M1005.5 449V468M1266.5 449V468M1275.5 449V468M24.5 468V487M33.5 468V487M294.5 468V487M1005.5 468V487M1266.5 468V487M1275.5 468V487M24.5 487V506M33.5 496.5H38M33.5 487V496.5M38 496.5H47M47 496.5H56M56 496.5H65M65 496.5H74M74 496.5H83M83 496.5H92M92 496.5H101M101 496.5H110M110 496.5H119M119 496.5H128M128 496.5H137M137 496.5H146M146 496.5H155M155 496.5H164M164 496.5H173M173 496.5H182M182 496.5H191M191 496.5H200M200 496.5H209M209 496.5H218M218 496.5H227M227 496.5H236M236 496.5H245M245 496.5H254M254 496.5H263M263 496.5H272M272 496.5H281M281 496.5H290M294.5 487V506M1005.5 487V506M1010 496.5H1019M1019 496.5H1028M1028 496.5H1037M1037 496.5H1046M1046 496.5H1055M1055 496.5H1064M1064 496.5H1073M1073 496.5H1082M1082 496.5H1091M1091 496.5H1100M1100 496.5H1109M1109 496.5H1118M1118 496.5H1127M1127 496.5H1136M1136 496.5H1145M1145 496.5H1154M1154 496.5H1163M1163 496.5H1172M1172 496.5H1181M1181 496.5H1190M1190 496.5H1199M1199 496.5H1208M1208 496.5H1217M1217 496.5H1226M1226 496.5H1235M1235 496.5H1244M1244 496.5H1253M1253 496.5H1262M1262 496.5H1266.5M1266.5 487V496.5M1275.5 487V506M24.5 506V525M33.5 515.5H38M33.5 515.5V525M38 515.5H47M191 515.5H200M200 515.5H209M209 515.5H218M218 515.5H227M227 515.5H236M236 515.5H245M245 515.5H254M254 515.5H263M263 515.5H272M272 515.5H281M281 515.5H290M294.5 506V525M1005.5 506V525M1010 515.5H1019M1019 515.5H1028M1028 515.5H1037M1037 515.5H1046M1046 515.5H1055M1055 515.5H1064M1064 515.5H1073M1073 515.5H1082M1082 515.5H1091M1091 515.5H1100M1100 515.5H1109M1109 515.5H1118M1118 515.5H1127M1127 515.5H1136M1136 515.5H1145M1145 515.5H1154M1154 515.5H1163M1163 515.5H1172M1172 515.5H1181M1181 515.5H1190M1190 515.5H1199M1199 515.5H1208M1208 515.5H1217M1217 515.5H1226M1226 515.5H1235M1235 515.5H1244M1244 515.5H1253M1253 515.5H1262M1262 515.5H1266.5M1266.5 515.5V525M1275.5 506V525M24.5 525V544M33.5 525V544M294.5 525V544M1005.5 525V544M1266.5 525V544M1275.5 525V544M24.5 544V563M33.5 544V563M294.5 544V563M1005.5 544V563M1266.5 544V563M1275.5 544V563M24.5 563V582M33.5 563V582M294.5 563V582M1005.5 563V582M1266.5 563V582M1275.5 563V582M24.5 582V601M33.5 582V601M294.5 582V601M1005.5 582V601M1266.5 582V601M1275.5 582V601M24.5 601V620M33.5 601V620M294.5 601V620M1005.5 601V620M1266.5 601V620M1275.5 601V620M24.5 620V639M33.5 620V639M294.5 620V639M1005.5 620V639M1266.5 620V639M1275.5 620V639M24.5 639V658M33.5 639V658M294.5 639V658M1005.5 639V658M1266.5 639V658M1275.5 639V658M24.5 658V677M33.5 658V677M294.5 658V677M1005.5 658V677M1266.5 658V677M1275.5 658V677M24.5 677V696M33.5 677V696M294.5 677V696M1005.5 677V696M1266.5 677V696M1275.5 677V696M24.5 696V715M33.5 696V715M294.5 696V715M1005.5 696V715M1266.5 696V715M1275.5 696V715M24.5 715V734M33.5 715V734M294.5 715V734M1005.5 715V734M1266.5 715V734M1275.5 715V734M24.5 734V753M33.5 743.5H38M33.5 734V743.5M38 743.5H47M47 743.5H56M56 743.5H65M65 743.5H74M74 743.5H83M83 743.5H92M92 743.5H101M101 743.5H110M110 743.5H119M119 743.5H128M128 743.5H137M137 743.5H146M146 743.5H155M155 743.5H164M164 743.5H173M173 743.5H182M182 743.5H191M191 743.5H200M200 743.5H209M209 743.5H218M218 743.5H227M227 743.5H236M236 743.5H245M245 743.5H254M254 743.5H263M263 743.5H272M272 743.5H281M281 743.5H290M294.5 734V753M1005.5 734V753M1010 743.5H1019M1019 743.5H1028M1028 743.5H1037M1037 743.5H1046M1046 743.5H1055M1055 743.5H1064M1064 743.5H1073M1073 743.5H1082M1082 743.5H1091M1091 743.5H1100M1100 743.5H1109M1109 743.5H1118M1118 743.5H1127M1127 743.5H1136M1136 743.5H1145M1145 743.5H1154M1154 743.5H1163M1163 743.5H1172M1172 743.5H1181M1181 743.5H1190M1190 743.5H1199M1199 743.5H1208M1208 743.5H1217M1217 743.5H1226M1226 743.5H1235M1235 743.5H1244M1244 743.5H1253M1253 743.5H1262M1262 743.5H1266.5M1266.5 734V743.5M1275.5 734V753M24.5 762.5H29M24.5 753V762.5M29 762.5H38M38 762.5H47M47 762.5H56M56 762.5H65M65 762.5H74M74 762.5H83M83 762.5H92M92 762.5H101M101 762.5H110M110 762.5H119M119 762.5H128M128 762.5H137M137 762.5H146M146 762.5H155M155 762.5H164M164 762.5H173M173 762.5H182M182 762.5H191M191 762.5H200M200 762.5H209M209 762.5H218M218 762.5H227M227 762.5H236M236 762.5H245M245 762.5H254M254 762.5H263M263 762.5H272M272 762.5H281M281 762.5H290M294.5 753V772M1005.5 753V772M1010 762.5H1019M1019 762.5H1028M1028 762.5H1037M1037 762.5H1046M1046 762.5H1055M1055 762.5H1064M1064 762.5H1073M1073 762.5H1082M1082 762.5H1091M1091 762.5H1100M1100 762.5H1109M1109 762.5H1118M1118 762.5H1127M1127 762.5H1136M1136 762.5H1145M1145 762.5H1154M1154 762.5H1163M1163 762.5H1172M1172 762.5H1181M1181 762.5H1190M1190 762.5H1199M1199 762.5H1208M1208 762.5H1217M1217 762.5H1226M1226 762.5H1235M1235 762.5H1244M1244 762.5H1253M1253 762.5H1262M1262 762.5H1271M1271 762.5H1275.5M1275.5 753V762.5M294.5 772V791M1005.5 772V791M299 800.5H299.5Q294.5 800.5 294.5 795.5V791M299 800.5H308M308 800.5H317M317 800.5H326M326 800.5H335M335 800.5H344M344 800.5H353M353 800.5H362M362 800.5H371M371 800.5H380M380 800.5H389M389 800.5H398M398 800.5H407M407 800.5H416M416 800.5H425M425 800.5H434M434 800.5H443M443 800.5H452M452 800.5H461M461 800.5H470M470 800.5H479M479 800.5H488M488 800.5H497M497 800.5H506M506 800.5H515M515 800.5H524M524 800.5H533M533 800.5H542M542 800.5H551M551 800.5H560M560 800.5H569M569 800.5H578M578 800.5H587M587 800.5H596M596 800.5H605M605 800.5H614M614 800.5H623M623 800.5H632M632 800.5H641M641 800.5H650M650 800.5H659M659 800.5H668M668 800.5H677M677 800.5H686M686 800.5H695M695 800.5H704M704 800.5H713M713 800.5H722M722 800.5H731M731 800.5H740M740 800.5H749M749 800.5H758M758 800.5H767M767 800.5H776M776 800.5H785M785 800.5H794M794 800.5H803M803 800.5H812M812 800.5H821M821 800.5H830M830 800.5H839M839 800.5H848M848 800.5H857M857 800.5H866M866 800.5H875M875 800.5H884M884 800.5H893M893 800.5H902M902 800.5H911M911 800.5H920M920 800.5H929M929 800.5H938M938 800.5H947M947 800.5H956M956 800.5H965M965 800.5H974M974 800.5H983M983 800.5H992M992 800.5H1001M1001 800.5H1000.5Q1005.5 800.5 1005.5 795.5V791" fill="none" stroke="#00ffff" stroke-width="1.3" stroke-linecap="square"/>
+<g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">
+<text x="20" y="64.5" fill="#ffaf00">Context:</text>
+<text x="119" y="64.5" fill="#ffffff" font-weight="700">demo</text>
+<text x="164" y="64.5" fill="#ffffff" font-weight="700">[RW]</text>
+<text x="623" y="64.5" fill="#00ffff" font-weight="700">&lt;Help&gt;</text>
+<text x="1100" y="64.5" fill="#ffaf00">_</text>
+<text x="1181" y="64.5" fill="#ffaf00">_</text>
+<text x="20" y="83.5" fill="#ffaf00">Identity:</text>
+<text x="119" y="83.5" fill="#ffffff" font-weight="700">demo</text>
+<text x="308" y="83.5" fill="#c9d1d9">kates</text>
+<text x="362" y="83.5" fill="#c9d1d9">dev</text>
+<text x="398" y="83.5" fill="#c9d1d9">(substrate</text>
+<text x="497" y="83.5" fill="#c9d1d9">v1.0.0)</text>
+<text x="1091" y="83.5" fill="#ffaf00">|</text>
+<text x="1109" y="83.5" fill="#ffaf00">|____</text>
+<text x="1163" y="83.5" fill="#ffaf00">_|</text>
+<text x="1190" y="83.5" fill="#ffaf00">|_</text>
+<text x="1217" y="83.5" fill="#ffaf00">___</text>
+<text x="1253" y="83.5" fill="#ffaf00">___</text>
+<text x="20" y="102.5" fill="#ffaf00">Atespace:</text>
+<text x="119" y="102.5" fill="#ffffff" font-weight="700">all</text>
+<text x="1091" y="102.5" fill="#ffaf00">|</text>
+<text x="1109" y="102.5" fill="#ffaf00">/</text>
+<text x="1127" y="102.5" fill="#ffaf00">/</text>
+<text x="1145" y="102.5" fill="#ffaf00">_`</text>
+<text x="1172" y="102.5" fill="#ffaf00">|</text>
+<text x="1199" y="102.5" fill="#ffaf00">_/</text>
+<text x="1226" y="102.5" fill="#ffaf00">-_|_-&lt;</text>
+<text x="20" y="121.5" fill="#ffaf00">Kates:</text>
+<text x="119" y="121.5" fill="#ffffff" font-weight="700">dev</text>
+<text x="308" y="121.5" fill="#c9d1d9">move</text>
+<text x="1091" y="121.5" fill="#ffaf00">|_\_\__,_|\__\___/__/</text>
+<text x="20" y="140.5" fill="#ffaf00">Substrate:</text>
+<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.0</text>
+<text x="326" y="140.5" fill="#c9d1d9">←↓↑→</text>
+<text x="371" y="140.5" fill="#c9d1d9">/</text>
+<text x="389" y="140.5" fill="#c9d1d9">h</text>
+<text x="407" y="140.5" fill="#c9d1d9">j</text>
+<text x="425" y="140.5" fill="#c9d1d9">k</text>
+<text x="479" y="140.5" fill="#c9d1d9">move</text>
+<text x="524" y="140.5" fill="#c9d1d9">the</text>
+<text x="560" y="140.5" fill="#c9d1d9">selection;</text>
+<text x="659" y="140.5" fill="#c9d1d9">on</text>
+<text x="686" y="140.5" fill="#c9d1d9">the</text>
+<text x="722" y="140.5" fill="#c9d1d9">Pulse,</text>
+<text x="785" y="140.5" fill="#c9d1d9">between</text>
+<text x="857" y="140.5" fill="#c9d1d9">panels</text>
+<text x="920" y="140.5" fill="#c9d1d9">and</text>
+<text x="956" y="140.5" fill="#c9d1d9">rows</text>
+<text x="20" y="159.5" fill="#ffaf00">Actors:</text>
+<text x="119" y="159.5" fill="#ffffff" font-weight="700">10</text>
+<text x="146" y="159.5" fill="#ffffff" font-weight="700">run</text>
+<text x="182" y="159.5" fill="#ffffff" font-weight="700">·</text>
+<text x="200" y="159.5" fill="#ffffff" font-weight="700">3</text>
+<text x="218" y="159.5" fill="#ffffff" font-weight="700">susp</text>
+<text x="263" y="159.5" fill="#ffffff" font-weight="700">·</text>
+<text x="281" y="159.5" fill="#ffffff" font-weight="700">1</text>
+<text x="326" y="159.5" fill="#c9d1d9">tab</text>
+<text x="362" y="159.5" fill="#c9d1d9">/</text>
+<text x="380" y="159.5" fill="#c9d1d9">shift+tab</text>
+<text x="479" y="159.5" fill="#c9d1d9">Pulse:</text>
+<text x="542" y="159.5" fill="#c9d1d9">the</text>
+<text x="578" y="159.5" fill="#c9d1d9">next</text>
+<text x="623" y="159.5" fill="#c9d1d9">or</text>
+<text x="650" y="159.5" fill="#c9d1d9">previous</text>
+<text x="731" y="159.5" fill="#c9d1d9">panel</text>
+<text x="20" y="178.5" fill="#ffaf00">Status:</text>
+<text x="119" y="178.5" fill="#ffffff" font-weight="700">⟳</text>
+<text x="137" y="178.5" fill="#ffffff" font-weight="700">2s</text>
+<text x="326" y="178.5" fill="#c9d1d9">enter</text>
+<text x="479" y="178.5" fill="#c9d1d9">drill</text>
+<text x="533" y="178.5" fill="#c9d1d9">into</text>
+<text x="578" y="178.5" fill="#c9d1d9">a</text>
+<text x="596" y="178.5" fill="#c9d1d9">Pulse</text>
+<text x="650" y="178.5" fill="#c9d1d9">panel</text>
+<text x="704" y="178.5" fill="#c9d1d9">or</text>
+<text x="731" y="178.5" fill="#c9d1d9">row;</text>
+<text x="776" y="178.5" fill="#c9d1d9">open</text>
+<text x="821" y="178.5" fill="#c9d1d9">the</text>
+<text x="857" y="178.5" fill="#c9d1d9">selected</text>
+<text x="938" y="178.5" fill="#c9d1d9">row</text>
+<text x="326" y="197.5" fill="#c9d1d9">esc</text>
+<text x="479" y="197.5" fill="#c9d1d9">close</text>
+<text x="533" y="197.5" fill="#c9d1d9">a</text>
+<text x="551" y="197.5" fill="#c9d1d9">view,</text>
+<text x="605" y="197.5" fill="#c9d1d9">clear</text>
+<text x="659" y="197.5" fill="#c9d1d9">marks</text>
+<text x="713" y="197.5" fill="#c9d1d9">or</text>
+<text x="740" y="197.5" fill="#c9d1d9">the</text>
+<text x="776" y="197.5" fill="#c9d1d9">filter,</text>
+<text x="848" y="197.5" fill="#c9d1d9">or</text>
+<text x="875" y="197.5" fill="#c9d1d9">go</text>
+<text x="902" y="197.5" fill="#c9d1d9">back</text>
+<text x="29" y="216.5" fill="#00ffff">┏</text>
+<text x="56" y="216.5" fill="#ffffff" font-weight="700" text-decoration="underline">actors</text>
+<text x="119" y="216.5" fill="#ffffff" font-weight="700" text-decoration="underline">·</text>
+<text x="137" y="216.5" fill="#ffffff" font-weight="700" text-decoration="underline">tags</text>
+<text x="182" y="216.5" fill="#ffffff" font-weight="700" text-decoration="underline">3</text>
+<text x="200" y="216.5" fill="#ffffff" font-weight="700" text-decoration="underline">·</text>
+<text x="218" y="216.5" fill="#ffffff" font-weight="700" text-decoration="underline">1</text>
+<text x="236" y="216.5" fill="#ffffff" font-weight="700" text-decoration="underline">publis</text>
+<text x="308" y="216.5" fill="#c9d1d9">actors</text>
+<text x="47" y="235.5" fill="#1c2128">●</text>
+<text x="65" y="235.5" fill="#1c2128">running</text>
+<text x="173" y="235.5" fill="#1c2128">10</text>
+<text x="326" y="235.5" fill="#c9d1d9">ctrl+s</text>
+<text x="479" y="235.5" fill="#c9d1d9">suspend</text>
+<text x="551" y="235.5" fill="#c9d1d9">actor</text>
+<text x="605" y="235.5" fill="#c9d1d9">or</text>
+<text x="632" y="235.5" fill="#c9d1d9">the</text>
+<text x="668" y="235.5" fill="#c9d1d9">marked</text>
+<text x="731" y="235.5" fill="#c9d1d9">ones</text>
+<text x="776" y="235.5" fill="#c9d1d9">(y/n;</text>
+<text x="830" y="235.5" fill="#c9d1d9">m:</text>
+<text x="857" y="235.5" fill="#c9d1d9">async</text>
+<text x="911" y="235.5" fill="#c9d1d9">or</text>
+<text x="938" y="235.5" fill="#c9d1d9">sync)</text>
+<text x="1010" y="235.5" fill="#c9d1d9">/60</text>
+<text x="47" y="254.5" fill="#6e7681">○</text>
+<text x="65" y="254.5" fill="#6e7681">suspended</text>
+<text x="182" y="254.5" fill="#c9d1d9">3</text>
+<text x="326" y="254.5" fill="#c9d1d9">r</text>
+<text x="344" y="254.5" fill="#c9d1d9">/</text>
+<text x="362" y="254.5" fill="#c9d1d9">v</text>
+<text x="479" y="254.5" fill="#c9d1d9">resume;</text>
+<text x="551" y="254.5" fill="#c9d1d9">revert</text>
+<text x="614" y="254.5" fill="#c9d1d9">to</text>
+<text x="641" y="254.5" fill="#c9d1d9">latest</text>
+<text x="704" y="254.5" fill="#c9d1d9">snapshot</text>
+<text x="785" y="254.5" fill="#c9d1d9">(type</text>
+<text x="839" y="254.5" fill="#c9d1d9">the</text>
+<text x="875" y="254.5" fill="#c9d1d9">name)</text>
+<text x="1010" y="254.5" fill="#c9d1d9">14%</text>
+<text x="47" y="273.5" fill="#f2545b" font-weight="700">✖</text>
+<text x="65" y="273.5" fill="#f2545b" font-weight="700">crashed</text>
+<text x="182" y="273.5" fill="#c9d1d9">1</text>
+<text x="326" y="273.5" fill="#c9d1d9">l</text>
+<text x="479" y="273.5" fill="#c9d1d9">stream</text>
+<text x="542" y="273.5" fill="#c9d1d9">a</text>
+<text x="560" y="273.5" fill="#c9d1d9">running</text>
+<text x="632" y="273.5" fill="#c9d1d9">actor&apos;s</text>
+<text x="704" y="273.5" fill="#c9d1d9">logs,</text>
+<text x="758" y="273.5" fill="#c9d1d9">full</text>
+<text x="803" y="273.5" fill="#c9d1d9">screen</text>
+<text x="1010" y="273.5" fill="#c9d1d9">11%</text>
+<text x="326" y="292.5" fill="#c9d1d9">e</text>
+<text x="479" y="292.5" fill="#c9d1d9">edit</text>
+<text x="524" y="292.5" fill="#c9d1d9">actor</text>
+<text x="578" y="292.5" fill="#c9d1d9">($VISUAL,</text>
+<text x="668" y="292.5" fill="#c9d1d9">$EDITOR,</text>
+<text x="749" y="292.5" fill="#c9d1d9">vi);</text>
+<text x="794" y="292.5" fill="#c9d1d9">pool:</text>
+<text x="848" y="292.5" fill="#c9d1d9">CPU</text>
+<text x="884" y="292.5" fill="#c9d1d9">and</text>
+<text x="920" y="292.5" fill="#c9d1d9">memory</text>
+<text x="29" y="311.5" fill="#00ffff">┗</text>
+<text x="326" y="311.5" fill="#c9d1d9">x</text>
+<text x="344" y="311.5" fill="#c9d1d9">/</text>
+<text x="362" y="311.5" fill="#c9d1d9">shift+f</text>
+<text x="479" y="311.5" fill="#c9d1d9">the</text>
+<text x="515" y="311.5" fill="#c9d1d9">actor&apos;s</text>
+<text x="587" y="311.5" fill="#c9d1d9">egress</text>
+<text x="650" y="311.5" fill="#c9d1d9">policy;</text>
+<text x="722" y="311.5" fill="#c9d1d9">port-forward</text>
+<text x="839" y="311.5" fill="#c9d1d9">to</text>
+<text x="866" y="311.5" fill="#c9d1d9">the</text>
+<text x="902" y="311.5" fill="#c9d1d9">actor</text>
+<text x="56" y="330.5" fill="#00ffff" font-weight="700">actors</text>
+<text x="119" y="330.5" fill="#00ffff" font-weight="700">by</text>
+<text x="146" y="330.5" fill="#00ffff" font-weight="700">atespace</text>
+<text x="326" y="330.5" fill="#c9d1d9">space</text>
+<text x="479" y="330.5" fill="#c9d1d9">mark</text>
+<text x="524" y="330.5" fill="#c9d1d9">actor</text>
+<text x="578" y="330.5" fill="#c9d1d9">for</text>
+<text x="614" y="330.5" fill="#c9d1d9">a</text>
+<text x="632" y="330.5" fill="#c9d1d9">bulk</text>
+<text x="677" y="330.5" fill="#c9d1d9">action</text>
+<text x="1010" y="330.5" fill="#00ffff" font-weight="700">s</text>
+<text x="1028" y="330.5" fill="#00ffff" font-weight="700">·</text>
+<text x="1046" y="330.5" fill="#00ffff" font-weight="700">cpu</text>
+<text x="47" y="349.5" fill="#87d7ff">support</text>
+<text x="308" y="349.5" fill="#c9d1d9">tables</text>
+<text x="1226" y="349.5" fill="#c9d1d9">15%</text>
+<text x="47" y="368.5" fill="#87d7ff">research</text>
+<text x="326" y="368.5" fill="#c9d1d9">y</text>
+<text x="479" y="368.5" fill="#c9d1d9">YAML</text>
+<text x="524" y="368.5" fill="#c9d1d9">of</text>
+<text x="551" y="368.5" fill="#c9d1d9">the</text>
+<text x="587" y="368.5" fill="#c9d1d9">selected</text>
+<text x="668" y="368.5" fill="#c9d1d9">actor,</text>
+<text x="731" y="368.5" fill="#c9d1d9">or</text>
+<text x="758" y="368.5" fill="#c9d1d9">of</text>
+<text x="785" y="368.5" fill="#c9d1d9">the</text>
+<text x="821" y="368.5" fill="#c9d1d9">selected</text>
+<text x="902" y="368.5" fill="#c9d1d9">row</text>
+<text x="1226" y="368.5" fill="#c9d1d9">13%</text>
+<text x="326" y="387.5" fill="#c9d1d9">n</text>
+<text x="479" y="387.5" fill="#c9d1d9">new</text>
+<text x="515" y="387.5" fill="#c9d1d9">actor,</text>
+<text x="578" y="387.5" fill="#c9d1d9">atespace</text>
+<text x="659" y="387.5" fill="#c9d1d9">or</text>
+<text x="686" y="387.5" fill="#c9d1d9">tag</text>
+<text x="722" y="387.5" fill="#c9d1d9">(form),</text>
+<text x="794" y="387.5" fill="#c9d1d9">template</text>
+<text x="875" y="387.5" fill="#c9d1d9">(editor)</text>
+<text x="1226" y="387.5" fill="#c9d1d9">13%</text>
+<text x="326" y="406.5" fill="#c9d1d9">ctrl+d</text>
+<text x="479" y="406.5" fill="#c9d1d9">actor,</text>
+<text x="542" y="406.5" fill="#c9d1d9">template,</text>
+<text x="632" y="406.5" fill="#c9d1d9">atespace,</text>
+<text x="722" y="406.5" fill="#c9d1d9">tag:</text>
+<text x="767" y="406.5" fill="#c9d1d9">delete</text>
+<text x="830" y="406.5" fill="#c9d1d9">(type</text>
+<text x="884" y="406.5" fill="#c9d1d9">the</text>
+<text x="920" y="406.5" fill="#c9d1d9">name)</text>
+<text x="326" y="425.5" fill="#c9d1d9">ctrl+d</text>
+<text x="479" y="425.5" fill="#c9d1d9">workers</text>
+<text x="551" y="425.5" fill="#c9d1d9">table:</text>
+<text x="614" y="425.5" fill="#c9d1d9">delete</text>
+<text x="677" y="425.5" fill="#c9d1d9">an</text>
+<text x="704" y="425.5" fill="#c9d1d9">empty</text>
+<text x="758" y="425.5" fill="#c9d1d9">worker</text>
+<text x="821" y="425.5" fill="#c9d1d9">(type</text>
+<text x="875" y="425.5" fill="#c9d1d9">the</text>
+<text x="911" y="425.5" fill="#c9d1d9">name)</text>
+<text x="326" y="444.5" fill="#c9d1d9">x</text>
+<text x="479" y="444.5" fill="#c9d1d9">atespaces</text>
+<text x="569" y="444.5" fill="#c9d1d9">table:</text>
+<text x="632" y="444.5" fill="#c9d1d9">the</text>
+<text x="668" y="444.5" fill="#c9d1d9">atespace&apos;s</text>
+<text x="767" y="444.5" fill="#c9d1d9">access</text>
+<text x="830" y="444.5" fill="#c9d1d9">policy</text>
+<text x="326" y="463.5" fill="#c9d1d9">e</text>
+<text x="479" y="463.5" fill="#c9d1d9">tags</text>
+<text x="524" y="463.5" fill="#c9d1d9">table:</text>
+<text x="587" y="463.5" fill="#c9d1d9">publish</text>
+<text x="659" y="463.5" fill="#c9d1d9">or</text>
+<text x="686" y="463.5" fill="#c9d1d9">unpublish</text>
+<text x="776" y="463.5" fill="#c9d1d9">the</text>
+<text x="812" y="463.5" fill="#c9d1d9">tag</text>
+<text x="848" y="463.5" fill="#c9d1d9">(y/n)</text>
+<text x="326" y="482.5" fill="#c9d1d9">+</text>
+<text x="344" y="482.5" fill="#c9d1d9">/</text>
+<text x="362" y="482.5" fill="#c9d1d9">-</text>
+<text x="380" y="482.5" fill="#c9d1d9">/</text>
+<text x="398" y="482.5" fill="#c9d1d9">=</text>
+<text x="479" y="482.5" fill="#c9d1d9">pools</text>
+<text x="533" y="482.5" fill="#c9d1d9">table:</text>
+<text x="596" y="482.5" fill="#c9d1d9">set</text>
+<text x="632" y="482.5" fill="#c9d1d9">the</text>
+<text x="668" y="482.5" fill="#c9d1d9">pool&apos;s</text>
+<text x="731" y="482.5" fill="#c9d1d9">replicas</text>
+<text x="812" y="482.5" fill="#c9d1d9">(scale</text>
+<text x="875" y="482.5" fill="#c9d1d9">up</text>
+<text x="902" y="482.5" fill="#c9d1d9">or</text>
+<text x="929" y="482.5" fill="#c9d1d9">down)</text>
+<text x="308" y="501.5" fill="#c9d1d9">views</text>
+<text x="56" y="520.5" fill="#00ffff" font-weight="700">recent</text>
+<text x="119" y="520.5" fill="#00ffff" font-weight="700">changes</text>
+<text x="326" y="520.5" fill="#c9d1d9">↑↓</text>
+<text x="353" y="520.5" fill="#c9d1d9">pgup/pgdn</text>
+<text x="479" y="520.5" fill="#c9d1d9">YAML</text>
+<text x="524" y="520.5" fill="#c9d1d9">or</text>
+<text x="551" y="520.5" fill="#c9d1d9">logs:</text>
+<text x="605" y="520.5" fill="#c9d1d9">scroll;</text>
+<text x="677" y="520.5" fill="#c9d1d9">logs:</text>
+<text x="731" y="520.5" fill="#c9d1d9">g</text>
+<text x="749" y="520.5" fill="#c9d1d9">G</text>
+<text x="767" y="520.5" fill="#c9d1d9">top,</text>
+<text x="812" y="520.5" fill="#c9d1d9">end;</text>
+<text x="857" y="520.5" fill="#c9d1d9">←→</text>
+<text x="884" y="520.5" fill="#c9d1d9">sideways</text>
+<text x="47" y="539.5" fill="#6e7681">no</text>
+<text x="74" y="539.5" fill="#6e7681">changes</text>
+<text x="146" y="539.5" fill="#6e7681">since</text>
+<text x="200" y="539.5" fill="#6e7681">kates</text>
+<text x="254" y="539.5" fill="#6e7681">star</text>
+<text x="326" y="539.5" fill="#c9d1d9">s</text>
+<text x="344" y="539.5" fill="#c9d1d9">w</text>
+<text x="362" y="539.5" fill="#c9d1d9">t</text>
+<text x="380" y="539.5" fill="#c9d1d9">f</text>
+<text x="479" y="539.5" fill="#c9d1d9">logs:</text>
+<text x="533" y="539.5" fill="#c9d1d9">autoscroll;</text>
+<text x="641" y="539.5" fill="#c9d1d9">wrap;</text>
+<text x="695" y="539.5" fill="#c9d1d9">timestamps;</text>
+<text x="803" y="539.5" fill="#c9d1d9">full</text>
+<text x="848" y="539.5" fill="#c9d1d9">screen</text>
+<text x="326" y="558.5" fill="#c9d1d9">0</text>
+<text x="344" y="558.5" fill="#c9d1d9">1</text>
+<text x="362" y="558.5" fill="#c9d1d9">2-6</text>
+<text x="398" y="558.5" fill="#c9d1d9">m</text>
+<text x="416" y="558.5" fill="#c9d1d9">c</text>
+<text x="479" y="558.5" fill="#c9d1d9">logs:</text>
+<text x="533" y="558.5" fill="#c9d1d9">tail;</text>
+<text x="587" y="558.5" fill="#c9d1d9">head;</text>
+<text x="641" y="558.5" fill="#c9d1d9">since</text>
+<text x="695" y="558.5" fill="#c9d1d9">1m-1h;</text>
+<text x="758" y="558.5" fill="#c9d1d9">mark;</text>
+<text x="812" y="558.5" fill="#c9d1d9">copy</text>
+<text x="857" y="558.5" fill="#c9d1d9">(OSC</text>
+<text x="902" y="558.5" fill="#c9d1d9">52)</text>
+<text x="326" y="577.5" fill="#c9d1d9">shift+c</text>
+<text x="398" y="577.5" fill="#c9d1d9">ctrl+s</text>
+<text x="479" y="577.5" fill="#c9d1d9">logs:</text>
+<text x="533" y="577.5" fill="#c9d1d9">clear;</text>
+<text x="596" y="577.5" fill="#c9d1d9">save</text>
+<text x="641" y="577.5" fill="#c9d1d9">to</text>
+<text x="668" y="577.5" fill="#c9d1d9">a</text>
+<text x="686" y="577.5" fill="#c9d1d9">file;</text>
+<text x="740" y="577.5" fill="#c9d1d9">shift+s/n:</text>
+<text x="839" y="577.5" fill="#c9d1d9">source,</text>
+<text x="911" y="577.5" fill="#c9d1d9">-c</text>
+<text x="326" y="596.5" fill="#c9d1d9">e</text>
+<text x="344" y="596.5" fill="#c9d1d9">/</text>
+<text x="362" y="596.5" fill="#c9d1d9">n</text>
+<text x="380" y="596.5" fill="#c9d1d9">/</text>
+<text x="398" y="596.5" fill="#c9d1d9">ctrl+d</text>
+<text x="479" y="596.5" fill="#c9d1d9">policy</text>
+<text x="542" y="596.5" fill="#c9d1d9">view:</text>
+<text x="596" y="596.5" fill="#c9d1d9">edit;</text>
+<text x="650" y="596.5" fill="#c9d1d9">create</text>
+<text x="713" y="596.5" fill="#c9d1d9">(editor);</text>
+<text x="803" y="596.5" fill="#c9d1d9">delete</text>
+<text x="866" y="596.5" fill="#c9d1d9">(type</text>
+<text x="920" y="596.5" fill="#c9d1d9">name)</text>
+<text x="308" y="615.5" fill="#c9d1d9">screens</text>
+<text x="326" y="634.5" fill="#c9d1d9">p</text>
+<text x="479" y="634.5" fill="#c9d1d9">the</text>
+<text x="515" y="634.5" fill="#c9d1d9">Pulse,</text>
+<text x="578" y="634.5" fill="#c9d1d9">the</text>
+<text x="614" y="634.5" fill="#c9d1d9">home</text>
+<text x="659" y="634.5" fill="#c9d1d9">screen</text>
+<text x="326" y="653.5" fill="#c9d1d9">a</text>
+<text x="344" y="653.5" fill="#c9d1d9">w</text>
+<text x="362" y="653.5" fill="#c9d1d9">t</text>
+<text x="380" y="653.5" fill="#c9d1d9">s</text>
+<text x="398" y="653.5" fill="#c9d1d9">o</text>
+<text x="416" y="653.5" fill="#c9d1d9">g</text>
+<text x="479" y="653.5" fill="#c9d1d9">actors,</text>
+<text x="551" y="653.5" fill="#c9d1d9">workers,</text>
+<text x="632" y="653.5" fill="#c9d1d9">templates,</text>
+<text x="731" y="653.5" fill="#c9d1d9">atespaces,</text>
+<text x="830" y="653.5" fill="#c9d1d9">pools</text>
+<text x="884" y="653.5" fill="#c9d1d9">or</text>
+<text x="911" y="653.5" fill="#c9d1d9">tags</text>
+<text x="326" y="672.5" fill="#c9d1d9">/</text>
+<text x="479" y="672.5" fill="#c9d1d9">filter</text>
+<text x="542" y="672.5" fill="#c9d1d9">the</text>
+<text x="578" y="672.5" fill="#c9d1d9">current</text>
+<text x="650" y="672.5" fill="#c9d1d9">screen</text>
+<text x="713" y="672.5" fill="#c9d1d9">(esc</text>
+<text x="758" y="672.5" fill="#c9d1d9">in</text>
+<text x="785" y="672.5" fill="#c9d1d9">the</text>
+<text x="821" y="672.5" fill="#c9d1d9">input</text>
+<text x="875" y="672.5" fill="#c9d1d9">clears</text>
+<text x="938" y="672.5" fill="#c9d1d9">it)</text>
+<text x="326" y="691.5" fill="#c9d1d9">:</text>
+<text x="479" y="691.5" fill="#c9d1d9">pulse</text>
+<text x="533" y="691.5" fill="#c9d1d9">floor</text>
+<text x="587" y="691.5" fill="#c9d1d9">actors</text>
+<text x="650" y="691.5" fill="#c9d1d9">workers</text>
+<text x="722" y="691.5" fill="#c9d1d9">pools</text>
+<text x="776" y="691.5" fill="#c9d1d9">templates</text>
+<text x="866" y="691.5" fill="#c9d1d9">tags</text>
+<text x="911" y="691.5" fill="#c9d1d9">atespaces</text>
+<text x="326" y="710.5" fill="#c9d1d9">:access</text>
+<text x="398" y="710.5" fill="#c9d1d9">/</text>
+<text x="416" y="710.5" fill="#c9d1d9">:pf</text>
+<text x="479" y="710.5" fill="#c9d1d9">global</text>
+<text x="542" y="710.5" fill="#c9d1d9">access</text>
+<text x="605" y="710.5" fill="#c9d1d9">policy;</text>
+<text x="677" y="710.5" fill="#c9d1d9">port</text>
+<text x="722" y="710.5" fill="#c9d1d9">forwards</text>
+<text x="803" y="710.5" fill="#c9d1d9">(ctrl+d</text>
+<text x="875" y="710.5" fill="#c9d1d9">stops</text>
+<text x="929" y="710.5" fill="#c9d1d9">one)</text>
+<text x="344" y="729.5" fill="#c9d1d9">tab</text>
+<text x="380" y="729.5" fill="#c9d1d9">/</text>
+<text x="398" y="729.5" fill="#c9d1d9">→</text>
+<text x="479" y="729.5" fill="#c9d1d9">accept</text>
+<text x="542" y="729.5" fill="#c9d1d9">the</text>
+<text x="578" y="729.5" fill="#c9d1d9">dimmed</text>
+<text x="641" y="729.5" fill="#c9d1d9">suggestion;</text>
+<text x="749" y="729.5" fill="#c9d1d9">↑↓</text>
+<text x="776" y="729.5" fill="#c9d1d9">earlier</text>
+<text x="848" y="729.5" fill="#c9d1d9">commands</text>
+<text x="326" y="748.5" fill="#c9d1d9">:actors</text>
+<text x="398" y="748.5" fill="#c9d1d9">&lt;n&gt;</text>
+<text x="479" y="748.5" fill="#c9d1d9">actors,</text>
+<text x="551" y="748.5" fill="#c9d1d9">templates</text>
+<text x="641" y="748.5" fill="#c9d1d9">or</text>
+<text x="668" y="748.5" fill="#c9d1d9">tags</text>
+<text x="713" y="748.5" fill="#c9d1d9">of</text>
+<text x="740" y="748.5" fill="#c9d1d9">atespace</text>
+<text x="821" y="748.5" fill="#c9d1d9">n;</text>
+<text x="848" y="748.5" fill="#c9d1d9">all</text>
+<text x="884" y="748.5" fill="#c9d1d9">or</text>
+<text x="911" y="748.5" fill="#c9d1d9">-</text>
+<text x="929" y="748.5" fill="#c9d1d9">for</text>
+<text x="965" y="748.5" fill="#c9d1d9">all</text>
+<text x="326" y="767.5" fill="#c9d1d9">:atespace</text>
+<text x="416" y="767.5" fill="#c9d1d9">&lt;n&gt;</text>
+<text x="479" y="767.5" fill="#c9d1d9">show</text>
+<text x="524" y="767.5" fill="#c9d1d9">the</text>
+<text x="560" y="767.5" fill="#c9d1d9">atespace</text>
+<text x="641" y="767.5" fill="#c9d1d9">named</text>
+<text x="695" y="767.5" fill="#c9d1d9">n</text>
+<text x="29" y="786.5" fill="#1c2128">&lt;pulse&gt;</text>
+<text x="326" y="786.5" fill="#c9d1d9">0</text>
+<text x="344" y="786.5" fill="#c9d1d9">/</text>
+<text x="362" y="786.5" fill="#c9d1d9">1-9</text>
+<text x="398" y="786.5" fill="#c9d1d9">/</text>
+<text x="416" y="786.5" fill="#c9d1d9">?</text>
+<text x="434" y="786.5" fill="#c9d1d9">/</text>
+<text x="452" y="786.5" fill="#c9d1d9">q</text>
+<text x="479" y="786.5" fill="#c9d1d9">all</text>
+<text x="515" y="786.5" fill="#c9d1d9">atespaces;</text>
+<text x="614" y="786.5" fill="#c9d1d9">atespace</text>
+<text x="695" y="786.5" fill="#c9d1d9">n;</text>
+<text x="722" y="786.5" fill="#c9d1d9">toggle</text>
+<text x="785" y="786.5" fill="#c9d1d9">this</text>
+<text x="830" y="786.5" fill="#c9d1d9">help;</text>
+<text x="884" y="786.5" fill="#c9d1d9">quit,</text>
+<text x="938" y="786.5" fill="#c9d1d9">ctrl+c</text>
+</g>
+</svg>

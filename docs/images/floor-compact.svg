@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="501" viewBox="0 0 760 501">
+<rect x="0.5" y="0.5" width="759" height="500" rx="10" fill="#0b0e14" stroke="#232a36"/>
+<path d="M0.5 36 V10.5 A10 10 0 0 1 10.5 0.5 H749.5 A10 10 0 0 1 759.5 10.5 V36 Z" fill="#141923"/>
+<line x1="0.5" y1="36" x2="759.5" y2="36" stroke="#232a36"/>
+<circle cx="20" cy="18" r="6" fill="#ff5f57"/>
+<circle cx="40" cy="18" r="6" fill="#febc2e"/>
+<circle cx="60" cy="18" r="6" fill="#28c840"/>
+<text x="380" y="22.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#8b949e">kates — 80×23</text>
+<g shape-rendering="crispEdges">
+<rect x="47" y="126" width="108" height="19" fill="#00ffff"/>
+<rect x="29" y="449" width="63" height="19" fill="#ffaf00"/>
+</g>
+<rect x="200" y="109.375" width="9" height="16.625" fill="#c9d1d9"/>
+<rect x="209" y="107" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="218" y="107" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="227" y="107" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="236" y="107" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="335" y="109.375" width="9" height="16.625" fill="#c9d1d9"/>
+<rect x="344" y="107" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="353" y="107" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="362" y="107" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="371" y="107" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="200" y="185.375" width="9" height="16.625" fill="#c9d1d9"/>
+<rect x="209" y="183" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="218" y="183" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="227" y="183" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="236" y="183" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="335" y="185.375" width="9" height="16.625" fill="#c9d1d9"/>
+<rect x="344" y="183" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="353" y="183" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="362" y="183" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="371" y="183" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="200" y="261.375" width="9" height="16.625" fill="#c9d1d9"/>
+<rect x="209" y="259" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="218" y="259" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="227" y="259" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="236" y="259" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="326" y="261.375" width="9" height="16.625" fill="#c9d1d9"/>
+<rect x="335" y="259" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="344" y="259" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="353" y="259" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<rect x="362" y="259" width="9" height="19" fill="#c9d1d9" fill-opacity="0.25"/>
+<path d="M24.5 78.5H29M24.5 78.5V88M29 78.5H38M38 78.5H47M47 78.5H56M56 78.5H65M65 78.5H74M74 78.5H83M83 78.5H92M92 78.5H101M101 78.5H110M110 78.5H119M119 78.5H128M128 78.5H137M137 78.5H146M146 78.5H155M155 78.5H164M164 78.5H173M173 78.5H182M182 78.5H191M191 78.5H200M200 78.5H209M209 78.5H218M218 78.5H227M227 78.5H236M236 78.5H245M245 78.5H254M254 78.5H263M263 78.5H272M272 78.5H281M281 78.5H290M290 78.5H299M299 78.5H308M452 78.5H461M461 78.5H470M470 78.5H479M479 78.5H488M488 78.5H497M497 78.5H506M506 78.5H515M515 78.5H524M524 78.5H533M533 78.5H542M542 78.5H551M551 78.5H560M560 78.5H569M569 78.5H578M578 78.5H587M587 78.5H596M596 78.5H605M605 78.5H614M614 78.5H623M623 78.5H632M632 78.5H641M641 78.5H650M650 78.5H659M659 78.5H668M668 78.5H677M677 78.5H686M686 78.5H695M695 78.5H704M704 78.5H713M713 78.5H722M722 78.5H731M731 78.5H735.5M735.5 78.5V88M24.5 88V107M735.5 88V107M24.5 107V126M735.5 107V126M24.5 126V145M735.5 126V145M24.5 145V164M735.5 145V164M24.5 164V183M735.5 164V183M24.5 183V202M735.5 183V202M24.5 202V221M735.5 202V221M24.5 221V240M735.5 221V240M24.5 240V259M735.5 240V259M24.5 259V278M735.5 259V278M24.5 278V297M735.5 278V297M24.5 297V316M735.5 297V316M24.5 316V335M735.5 316V335M24.5 335V354M735.5 335V354M24.5 354V373M735.5 354V373M24.5 373V392M735.5 373V392M24.5 392V411M735.5 392V411M24.5 420.5H29M24.5 411V420.5M29 420.5H38M38 420.5H47M47 420.5H56M56 420.5H65M65 420.5H74M74 420.5H83M83 420.5H92M92 420.5H101M101 420.5H110M110 420.5H119M119 420.5H128M128 420.5H137M137 420.5H146M146 420.5H155M155 420.5H164M164 420.5H173M173 420.5H182M182 420.5H191M191 420.5H200M200 420.5H209M209 420.5H218M218 420.5H227M227 420.5H236M236 420.5H245M245 420.5H254M254 420.5H263M263 420.5H272M272 420.5H281M281 420.5H290M290 420.5H299M299 420.5H308M308 420.5H317M317 420.5H326M326 420.5H335M335 420.5H344M344 420.5H353M353 420.5H362M362 420.5H371M371 420.5H380M380 420.5H389M389 420.5H398M398 420.5H407M407 420.5H416M416 420.5H425M425 420.5H434M434 420.5H443M443 420.5H452M452 420.5H461M461 420.5H470M470 420.5H479M479 420.5H488M488 420.5H497M497 420.5H506M506 420.5H515M515 420.5H524M524 420.5H533M533 420.5H542M542 420.5H551M551 420.5H560M560 420.5H569M569 420.5H578M578 420.5H587M587 420.5H596M596 420.5H605M605 420.5H614M614 420.5H623M623 420.5H632M632 420.5H641M641 420.5H650M650 420.5H659M659 420.5H668M668 420.5H677M677 420.5H686M686 420.5H695M695 420.5H704M704 420.5H713M713 420.5H722M722 420.5H731M731 420.5H735.5M735.5 411V420.5" fill="none" stroke="#00ffff" stroke-width="1.3" stroke-linecap="square"/>
+<path d="M33.5 97.5H38M33.5 97.5V107M344 97.5H353M353 97.5H362M362 97.5H371M371 97.5H380M380 97.5H389M389 97.5H398M398 97.5H407M407 97.5H416M416 97.5H425M425 97.5H434M434 97.5H443M443 97.5H452M452 97.5H461M461 97.5H470M470 97.5H479M479 97.5H488M488 97.5H497M497 97.5H506M506 97.5H515M515 97.5H524M524 97.5H533M533 97.5H542M542 97.5H551M551 97.5H560M560 97.5H564.5M564.5 97.5V107M33.5 107V126M564.5 107V126M33.5 126V145M564.5 126V145M33.5 154.5H38M33.5 145V154.5M38 154.5H47M47 154.5H56M56 154.5H65M65 154.5H74M74 154.5H83M83 154.5H92M92 154.5H101M101 154.5H110M110 154.5H119M119 154.5H128M128 154.5H137M137 154.5H146M146 154.5H155M155 154.5H164M164 154.5H173M173 154.5H182M182 154.5H191M191 154.5H200M200 154.5H209M209 154.5H218M218 154.5H227M227 154.5H236M236 154.5H245M245 154.5H254M254 154.5H263M263 154.5H272M272 154.5H281M281 154.5H290M290 154.5H299M299 154.5H308M308 154.5H317M317 154.5H326M326 154.5H335M335 154.5H344M344 154.5H353M353 154.5H362M362 154.5H371M371 154.5H380M380 154.5H389M389 154.5H398M398 154.5H407M407 154.5H416M416 154.5H425M425 154.5H434M434 154.5H443M443 154.5H452M452 154.5H461M461 154.5H470M470 154.5H479M479 154.5H488M488 154.5H497M497 154.5H506M506 154.5H515M515 154.5H524M524 154.5H533M533 154.5H542M542 154.5H551M551 154.5H560M560 154.5H564.5M564.5 145V154.5M33.5 173.5H38M33.5 173.5V183M344 173.5H353M353 173.5H362M362 173.5H371M371 173.5H380M380 173.5H389M389 173.5H398M398 173.5H407M407 173.5H416M416 173.5H425M425 173.5H434M434 173.5H443M443 173.5H452M452 173.5H461M461 173.5H470M470 173.5H479M479 173.5H488M488 173.5H497M497 173.5H506M506 173.5H515M515 173.5H524M524 173.5H533M533 173.5H542M542 173.5H551M551 173.5H560M560 173.5H564.5M564.5 173.5V183M33.5 183V202M564.5 183V202M33.5 202V221M564.5 202V221M33.5 230.5H38M33.5 221V230.5M38 230.5H47M47 230.5H56M56 230.5H65M65 230.5H74M74 230.5H83M83 230.5H92M92 230.5H101M101 230.5H110M110 230.5H119M119 230.5H128M128 230.5H137M137 230.5H146M146 230.5H155M155 230.5H164M164 230.5H173M173 230.5H182M182 230.5H191M191 230.5H200M200 230.5H209M209 230.5H218M218 230.5H227M227 230.5H236M236 230.5H245M245 230.5H254M254 230.5H263M263 230.5H272M272 230.5H281M281 230.5H290M290 230.5H299M299 230.5H308M308 230.5H317M317 230.5H326M326 230.5H335M335 230.5H344M344 230.5H353M353 230.5H362M362 230.5H371M371 230.5H380M380 230.5H389M389 230.5H398M398 230.5H407M407 230.5H416M416 230.5H425M425 230.5H434M434 230.5H443M443 230.5H452M452 230.5H461M461 230.5H470M470 230.5H479M479 230.5H488M488 230.5H497M497 230.5H506M506 230.5H515M515 230.5H524M524 230.5H533M533 230.5H542M542 230.5H551M551 230.5H560M560 230.5H564.5M564.5 221V230.5M33.5 249.5H38M33.5 249.5V259M362 249.5H371M371 249.5H380M380 249.5H389M389 249.5H398M398 249.5H407M407 249.5H411.5M411.5 249.5V259M33.5 259V278M411.5 259V278M33.5 278V297M411.5 278V297M33.5 306.5H38M33.5 297V306.5M38 306.5H47M47 306.5H56M56 306.5H65M65 306.5H74M74 306.5H83M83 306.5H92M92 306.5H101M101 306.5H110M110 306.5H119M119 306.5H128M128 306.5H137M137 306.5H146M146 306.5H155M155 306.5H164M164 306.5H173M173 306.5H182M182 306.5H191M191 306.5H200M200 306.5H209M209 306.5H218M218 306.5H227M227 306.5H236M236 306.5H245M245 306.5H254M254 306.5H263M263 306.5H272M272 306.5H281M281 306.5H290M290 306.5H299M299 306.5H308M308 306.5H317M317 306.5H326M326 306.5H335M335 306.5H344M344 306.5H353M353 306.5H362M362 306.5H371M371 306.5H380M380 306.5H389M389 306.5H398M398 306.5H407M407 306.5H411.5M411.5 297V306.5" fill="none" stroke="#c9d1d9" stroke-width="1.3" stroke-linecap="square"/>
+<g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">
+<text x="20" y="64.5" fill="#c9d1d9">kates</text>
+<text x="74" y="64.5" fill="#c9d1d9">▸</text>
+<text x="92" y="64.5" fill="#c9d1d9">demo</text>
+<text x="137" y="64.5" fill="#c9d1d9">▸</text>
+<text x="155" y="64.5" fill="#c9d1d9">all</text>
+<text x="191" y="64.5" fill="#c9d1d9">▸</text>
+<text x="209" y="64.5" fill="#c9d1d9">as</text>
+<text x="236" y="64.5" fill="#c9d1d9">demo</text>
+<text x="452" y="64.5" fill="#c9d1d9">⟳</text>
+<text x="470" y="64.5" fill="#c9d1d9">2s</text>
+<text x="515" y="64.5" fill="#c9d1d9">10</text>
+<text x="542" y="64.5" fill="#c9d1d9">run</text>
+<text x="578" y="64.5" fill="#c9d1d9">·</text>
+<text x="596" y="64.5" fill="#c9d1d9">3</text>
+<text x="614" y="64.5" fill="#c9d1d9">susp</text>
+<text x="659" y="64.5" fill="#c9d1d9">·</text>
+<text x="677" y="64.5" fill="#c9d1d9">1</text>
+<text x="695" y="64.5" fill="#c9d1d9">crash</text>
+<text x="317" y="83.5" fill="#00ffff" font-weight="700">floor(all)[14]</text>
+<text x="47" y="102.5" fill="#c9d1d9">pool-a</text>
+<text x="110" y="102.5" fill="#c9d1d9">/</text>
+<text x="128" y="102.5" fill="#c9d1d9">pool-a-0-fplln</text>
+<text x="263" y="102.5" fill="#c9d1d9">·</text>
+<text x="281" y="102.5" fill="#c9d1d9">ACTIVE</text>
+<text x="47" y="121.5" fill="#c9d1d9">actors</text>
+<text x="110" y="121.5" fill="#c9d1d9">4/20</text>
+<text x="164" y="121.5" fill="#c9d1d9">cpu</text>
+<text x="254" y="121.5" fill="#c9d1d9">12%</text>
+<text x="299" y="121.5" fill="#c9d1d9">mem</text>
+<text x="389" y="121.5" fill="#c9d1d9">12%</text>
+<text x="47" y="140.5" fill="#1c2128">●</text>
+<text x="65" y="140.5" fill="#1c2128">builder-0</text>
+<text x="173" y="140.5" fill="#5fd38d">●</text>
+<text x="191" y="140.5" fill="#c9d1d9">release-0</text>
+<text x="299" y="140.5" fill="#5fd38d">●</text>
+<text x="317" y="140.5" fill="#c9d1d9">frontend-0</text>
+<text x="425" y="140.5" fill="#5fd38d">●</text>
+<text x="443" y="140.5" fill="#c9d1d9">router-0</text>
+<text x="47" y="178.5" fill="#c9d1d9">pool-a</text>
+<text x="110" y="178.5" fill="#c9d1d9">/</text>
+<text x="128" y="178.5" fill="#c9d1d9">pool-a-1-gziey</text>
+<text x="263" y="178.5" fill="#c9d1d9">·</text>
+<text x="281" y="178.5" fill="#c9d1d9">ACTIVE</text>
+<text x="47" y="197.5" fill="#c9d1d9">actors</text>
+<text x="110" y="197.5" fill="#c9d1d9">4/20</text>
+<text x="164" y="197.5" fill="#c9d1d9">cpu</text>
+<text x="254" y="197.5" fill="#c9d1d9">12%</text>
+<text x="299" y="197.5" fill="#c9d1d9">mem</text>
+<text x="389" y="197.5" fill="#c9d1d9">12%</text>
+<text x="47" y="216.5" fill="#5fd38d">●</text>
+<text x="65" y="216.5" fill="#c9d1d9">builder-1</text>
+<text x="173" y="216.5" fill="#5fd38d">●</text>
+<text x="191" y="216.5" fill="#c9d1d9">linter-0</text>
+<text x="299" y="216.5" fill="#5fd38d">●</text>
+<text x="317" y="216.5" fill="#c9d1d9">frontend-1</text>
+<text x="425" y="216.5" fill="#5fd38d">●</text>
+<text x="443" y="216.5" fill="#c9d1d9">router-1</text>
+<text x="47" y="254.5" fill="#c9d1d9">pool-a</text>
+<text x="110" y="254.5" fill="#c9d1d9">/</text>
+<text x="128" y="254.5" fill="#c9d1d9">pool-a-2-oh43e</text>
+<text x="263" y="254.5" fill="#c9d1d9">·</text>
+<text x="281" y="254.5" fill="#c9d1d9">DRAINING</text>
+<text x="47" y="273.5" fill="#c9d1d9">actors</text>
+<text x="110" y="273.5" fill="#c9d1d9">3/20</text>
+<text x="164" y="273.5" fill="#c9d1d9">cpu</text>
+<text x="254" y="273.5" fill="#c9d1d9">9%</text>
+<text x="290" y="273.5" fill="#c9d1d9">mem</text>
+<text x="380" y="273.5" fill="#c9d1d9">9%</text>
+<text x="47" y="292.5" fill="#5fd38d">●</text>
+<text x="65" y="292.5" fill="#c9d1d9">builder-2</text>
+<text x="173" y="292.5" fill="#5fd38d">●</text>
+<text x="191" y="292.5" fill="#c9d1d9">frontend-2</text>
+<text x="29" y="330.5" fill="#c9d1d9">crashed</text>
+<text x="110" y="330.5" fill="#f2545b" font-weight="700">✖</text>
+<text x="128" y="330.5" fill="#c9d1d9">summarizer-0</text>
+<text x="29" y="349.5" fill="#c9d1d9">parked</text>
+<text x="110" y="349.5" fill="#6e7681">○</text>
+<text x="128" y="349.5" fill="#c9d1d9">scanner-0</text>
+<text x="227" y="349.5" fill="#6e7681">○</text>
+<text x="245" y="349.5" fill="#c9d1d9">archive-0</text>
+<text x="344" y="349.5" fill="#6e7681">○</text>
+<text x="362" y="349.5" fill="#c9d1d9">summarizer-1</text>
+<text x="29" y="368.5" fill="#c9d1d9">▸</text>
+<text x="47" y="368.5" fill="#c9d1d9">research/builder-0</text>
+<text x="227" y="368.5" fill="#5fd38d">RUNNING</text>
+<text x="308" y="368.5" fill="#c9d1d9">tmpl</text>
+<text x="353" y="368.5" fill="#c9d1d9">builder</text>
+<text x="434" y="368.5" fill="#c9d1d9">on</text>
+<text x="461" y="368.5" fill="#c9d1d9">pool-a/pool-a-0-fplln</text>
+<text x="668" y="368.5" fill="#c9d1d9">5d</text>
+<text x="20" y="444.5" fill="#0087ff">&lt;ctrl+s&gt;</text>
+<text x="101" y="444.5" fill="#c9d1d9">Suspend</text>
+<text x="173" y="444.5" fill="#6e7681">&lt;r&gt;</text>
+<text x="209" y="444.5" fill="#6e7681">Resume</text>
+<text x="272" y="444.5" fill="#0087ff">&lt;v&gt;</text>
+<text x="308" y="444.5" fill="#c9d1d9">Revert</text>
+<text x="371" y="444.5" fill="#0087ff">&lt;l&gt;</text>
+<text x="407" y="444.5" fill="#c9d1d9">Logs</text>
+<text x="452" y="444.5" fill="#0087ff">&lt;y&gt;</text>
+<text x="488" y="444.5" fill="#c9d1d9">YAML</text>
+<text x="533" y="444.5" fill="#0087ff">&lt;e&gt;</text>
+<text x="569" y="444.5" fill="#c9d1d9">Edit</text>
+<text x="614" y="444.5" fill="#0087ff">&lt;?&gt;</text>
+<text x="650" y="444.5" fill="#c9d1d9">Help</text>
+<text x="29" y="463.5" fill="#1c2128">&lt;floor&gt;</text>
+</g>
+</svg>
