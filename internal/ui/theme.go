@@ -97,7 +97,9 @@ func newTheme(noColor, dark bool) Theme {
 	t.green = fg(lipgloss.Green)
 	t.cyan = fg(lipgloss.Cyan)
 	t.yellow = fg(lipgloss.Yellow)
-	t.dim = fg(lipgloss.BrightBlack)
+	// A fixed grey, not ANSI bright black: some themes, Solarized among
+	// them, make bright black the background colour.
+	t.dim = fg(c("243", "245"))
 	t.magenta = fg(lipgloss.Magenta)
 	t.red = fg(lipgloss.Red)
 	t.crashed = fg(lipgloss.Red).Bold(true)
