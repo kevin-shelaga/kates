@@ -38,6 +38,31 @@ func TestThemeNoColor(t *testing.T) {
 	}
 }
 
+func TestThemeLightBackground(t *testing.T) {
+	dark, light := NewTheme(false), newTheme(false, false)
+	if got, want := newTheme(false, true).text.GetForeground(), dark.text.GetForeground(); got != want {
+		t.Errorf("dark theme text = %v, want NewTheme's %v", got, want)
+	}
+	// The pale colours that vanish on white get darker shades.
+	for name, pair := range map[string][2]lipgloss.Style{
+		"value":  {dark.value, light.value},
+		"border": {dark.border, light.border},
+		"text":   {dark.text, light.text},
+		"key":    {dark.key, light.key},
+	} {
+		if pair[0].GetForeground() == pair[1].GetForeground() {
+			t.Errorf("%s: light theme keeps the dark theme's %v", name, pair[0].GetForeground())
+		}
+	}
+	// Chips keep black text on a bright background, which reads on both.
+	if dark.selected.GetBackground() != light.selected.GetBackground() {
+		t.Errorf("selection background changed on a light background")
+	}
+	if got := newTheme(true, false).text.Render("x"); got != "x" {
+		t.Errorf("no-colour light render = %q, want %q", got, "x")
+	}
+}
+
 func TestTruncate(t *testing.T) {
 	if got := Truncate("task-41a", 5); got != "task…" {
 		t.Errorf("got %q", got)

@@ -78,13 +78,21 @@ type Theme struct {
 	containers   []lipgloss.Style // container names, picked by name; none without colour
 }
 
-// NewTheme builds a theme; noColor yields styles that add no colour, and no
-// attribute but the selection's reverse video.
-func NewTheme(noColor bool) Theme {
+// NewTheme builds a theme for a dark background; noColor yields styles that
+// add no colour, and no attribute but the selection's reverse video.
+func NewTheme(noColor bool) Theme { return newTheme(noColor, true) }
+
+// newTheme builds a theme for a dark or a light background. The light one
+// keeps each colour's hue but uses a darker shade, so text drawn in the
+// palette's pale colours stays readable on white.
+func newTheme(noColor, dark bool) Theme {
 	t := Theme{noColor: noColor, selected: lipgloss.NewStyle().Reverse(true)}
 	if noColor {
 		return t
 	}
+	ld := lipgloss.LightDark(dark)
+	// c is a 256-colour index: dk on a dark background, lt on a light one.
+	c := func(lt, dk string) color.Color { return ld(lipgloss.Color(lt), lipgloss.Color(dk)) }
 	fg := func(c color.Color) lipgloss.Style { return lipgloss.NewStyle().Foreground(c) }
 	t.green = fg(lipgloss.Green)
 	t.cyan = fg(lipgloss.Cyan)
@@ -94,43 +102,46 @@ func NewTheme(noColor bool) Theme {
 	t.red = fg(lipgloss.Red)
 	t.crashed = fg(lipgloss.Red).Bold(true)
 
-	orange, white, blue, aqua := lipgloss.Color("214"), lipgloss.Color("15"), lipgloss.Color("33"), lipgloss.Color("51")
+	orange, white, blue, aqua := c("166", "214"), c("235", "15"), c("26", "33"), c("30", "51")
+	// Chip backgrounds keep the bright shades: black text reads on them on
+	// either background.
+	chipOrange, chipBlue, chipAqua := lipgloss.Color("214"), lipgloss.Color("33"), lipgloss.Color("51")
 	t.label = fg(orange)
 	t.value = fg(white).Bold(true)
 	t.key = fg(blue)
-	t.digit = fg(lipgloss.Color("13"))
+	t.digit = fg(c("127", "13"))
 	t.current = fg(white).Bold(true).Underline(true)
 	t.logo = fg(orange)
 	t.border = fg(aqua)
 	t.title = fg(aqua).Bold(true)
-	t.text = fg(lipgloss.Color("117"))
+	t.text = fg(c("24", "117"))
 	t.header = fg(white).Bold(true)
-	t.selected = lipgloss.NewStyle().Foreground(lipgloss.Black).Background(aqua)
-	t.crumb = lipgloss.NewStyle().Foreground(lipgloss.Black).Background(blue)
-	t.crumbEnd = lipgloss.NewStyle().Foreground(lipgloss.Black).Background(orange)
+	t.selected = lipgloss.NewStyle().Foreground(lipgloss.Black).Background(chipAqua)
+	t.crumb = lipgloss.NewStyle().Foreground(lipgloss.Black).Background(chipBlue)
+	t.crumbEnd = lipgloss.NewStyle().Foreground(lipgloss.Black).Background(chipOrange)
 
-	c := func(n string) color.Color { return lipgloss.Color(n) }
 	t.logLabel = fg(blue)
-	t.logOn = fg(c("119")).Bold(true)
-	t.logTime = fg(c("109"))
+	t.logOn = fg(c("28", "119")).Bold(true)
+	t.logTime = fg(c("66", "109"))
 	t.logBody = t.text
-	t.logErrLine = fg(c("210"))
-	t.logWarnLine = fg(c("222"))
-	t.logDebugLine = fg(c("246"))
-	t.logKey = fg(c("147"))
-	t.logString = fg(c("150"))
-	t.logNumber = fg(c("215"))
-	t.logLiteral = fg(c("176"))
-	t.logPunct = fg(c("244"))
+	t.logErrLine = fg(c("124", "210"))
+	t.logWarnLine = fg(c("130", "222"))
+	t.logDebugLine = fg(c("243", "246"))
+	t.logKey = fg(c("61", "147"))
+	t.logString = fg(c("64", "150"))
+	t.logNumber = fg(c("166", "215"))
+	t.logLiteral = fg(c("132", "176"))
+	t.logPunct = fg(c("244", "244"))
 	t.logMark = fg(orange).Bold(true)
-	t.lvlTrace = fg(c("244")).Bold(true)
-	t.lvlDebug = fg(c("75")).Bold(true)
-	t.lvlInfo = fg(c("42")).Bold(true)
-	t.lvlWarn = fg(c("220")).Bold(true)
-	t.lvlError = fg(c("196")).Bold(true)
-	t.lvlFatal = lipgloss.NewStyle().Foreground(white).Background(c("160")).Bold(true)
-	for _, n := range []string{"213", "141", "81", "120", "183", "45", "179", "69"} {
-		t.containers = append(t.containers, fg(c(n)).Bold(true))
+	t.lvlTrace = fg(c("244", "244")).Bold(true)
+	t.lvlDebug = fg(c("25", "75")).Bold(true)
+	t.lvlInfo = fg(c("28", "42")).Bold(true)
+	t.lvlWarn = fg(c("136", "220")).Bold(true)
+	t.lvlError = fg(c("160", "196")).Bold(true)
+	t.lvlFatal = lipgloss.NewStyle().Foreground(lipgloss.Color("15")).Background(lipgloss.Color("160")).Bold(true)
+	light := []string{"163", "92", "31", "28", "97", "30", "130", "25"}
+	for i, n := range []string{"213", "141", "81", "120", "183", "45", "179", "69"} {
+		t.containers = append(t.containers, fg(c(light[i], n)).Bold(true))
 	}
 	return t
 }
