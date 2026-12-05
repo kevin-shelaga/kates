@@ -234,7 +234,17 @@ func (m appModel) pollCmd() tea.Cmd {
 	return func() tea.Msg { return viewMsg{view: p.Poll(ctx)} }
 }
 
-func (m appModel) Init() tea.Cmd { return m.pollCmd() }
+// Init starts polling and asks the terminal for its background colour, which
+// picks the theme for a dark or a light background.
+func (m appModel) Init() tea.Cmd { return tea.Batch(m.pollCmd(), tea.RequestBackgroundColor) }
+
+// setTheme replaces the theme everywhere a screen keeps a copy of it.
+func (m *appModel) setTheme(t Theme) {
+	m.theme, m.floor.theme, m.pulse.theme = t, t, t
+	if m.viewer != nil {
+		m.viewer.theme = t
+	}
+}
 
 // pollNow polls at once (after the running poll, if any) and cancels the
 // scheduled tick, so there is only ever one poll loop.
@@ -295,6 +305,8 @@ func (m appModel) update(msg tea.Msg) (tea.Model, tea.Cmd) {
 	switch msg := msg.(type) {
 	case tea.WindowSizeMsg:
 		m.width, m.height = msg.Width, msg.Height
+	case tea.BackgroundColorMsg:
+		m.setTheme(newTheme(m.cfg.NoColor, msg.IsDark()))
 	case viewMsg:
 		return m.handleView(msg)
 	case pollMsg:

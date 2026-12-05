@@ -144,14 +144,33 @@ func TestViewMsgSchedulesPoll(t *testing.T) {
 	if init == nil {
 		t.Fatal("Init returned no command")
 	}
-	msg := init()
+	batch, ok := init().(tea.BatchMsg)
+	if !ok || len(batch) == 0 {
+		t.Fatalf("Init command returned %T, want a batch starting with the poll", init())
+	}
+	msg := batch[0]()
 	vm, ok := msg.(viewMsg)
 	if !ok {
-		t.Fatalf("Init command returned %T, want viewMsg", msg)
+		t.Fatalf("Init's first command returned %T, want viewMsg", msg)
 	}
 	_, cmd := update(t, m, vm)
 	if cmd == nil {
 		t.Fatal("viewMsg did not schedule the next poll")
+	}
+}
+
+func TestBackgroundColorPicksTheme(t *testing.T) {
+	m := newTestApp(t, func(c *Config) { c.NoColor = false })
+	want := newTheme(false, false).text.GetForeground()
+	m, _ = update(t, m, tea.BackgroundColorMsg{Color: lipgloss.Color("#f6f8fa")})
+	for name, th := range map[string]Theme{"app": m.theme, "floor": m.floor.theme, "pulse": m.pulse.theme} {
+		if got := th.text.GetForeground(); got != want {
+			t.Errorf("%s: light background text = %v, want %v", name, got, want)
+		}
+	}
+	m, _ = update(t, m, tea.BackgroundColorMsg{Color: lipgloss.Color("#000000")})
+	if got, want := m.theme.text.GetForeground(), NewTheme(false).text.GetForeground(); got != want {
+		t.Errorf("dark background text = %v, want %v", got, want)
 	}
 }
 
