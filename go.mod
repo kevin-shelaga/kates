@@ -8,7 +8,7 @@ require (
 	github.com/charmbracelet/x/ansi v0.12.0
 	github.com/spf13/cobra v1.10.2
 	go.ate.dev/substrate v1.0.1
-	go.yaml.in/yaml/v3 v3.0.5
+	go.yaml.in/yaml/v3 v3.0.6
 	golang.org/x/sys v0.48.0
 	google.golang.org/grpc v1.85.0
 	google.golang.org/protobuf v1.36.12
