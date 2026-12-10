@@ -71,7 +71,7 @@ func mapErr(err error) error {
 		e.Kind = substrate.ErrUnavailable
 	case codes.Unimplemented:
 		e.Kind = substrate.ErrMismatch
-		e.Msg = "server does not support this call; kates was built for Substrate v1.0.0"
+		e.Msg = "server does not support this call; kates was built for Substrate v1.0.1"
 	case codes.NotFound:
 		e.Kind = substrate.ErrNotFound
 	default:

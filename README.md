@@ -6,7 +6,7 @@
 
 <p>
 <img alt="Go 1.27" src="https://img.shields.io/badge/Go-1.27-00ADD8?style=flat-square&logo=go">
-<img alt="Agent Substrate v1.0.0" src="https://img.shields.io/badge/Agent%20Substrate-v1.0.0-6f42c1?style=flat-square">
+<img alt="Agent Substrate v1.0.1" src="https://img.shields.io/badge/Agent%20Substrate-v1.0.1-6f42c1?style=flat-square">
 <img alt="platform: macOS | Linux" src="https://img.shields.io/badge/platform-macOS%20%7C%20Linux-555555?style=flat-square">
 <img alt="TUI: Bubble Tea v2" src="https://img.shields.io/badge/TUI-Bubble%20Tea%20v2-ff5f87?style=flat-square">
 <img alt="status: alpha" src="https://img.shields.io/badge/status-alpha-orange?style=flat-square">
@@ -873,7 +873,7 @@ Requirements:
 - A terminal with UTF-8 and at least 60 columns by 12 rows (80×24 or more
   for the full header).
 - For a real cluster: a kubeconfig with access to a cluster running Agent
-  Substrate v1.0.0. The demo needs nothing.
+  Substrate v1.0.1. The demo needs nothing.
 
 Download a release: pick the archive for your system from the
 [releases page](https://github.com/kevin-shelaga/kates/releases), check it
@@ -917,7 +917,7 @@ Check what you have:
 kates version
 ```
 
-It prints `kates <version> (substrate v1.0.0)`. `make build` sets the kates
+It prints `kates <version> (substrate v1.0.1)`. `make build` sets the kates
 version from `git describe --tags --always --dirty`; a plain `go build`
 reports `dev`. The Substrate version is the API release kates was compiled
 against.
@@ -1189,7 +1189,7 @@ From top to bottom:
   suspended and crashed actors, plus `N marked` when marks are set and
   `⇄ N` while N port forwards listen) and
   `Status:` (`⟳ 2s`, the refresh interval, replaced when something is wrong
-  by `token expired or rejected`, `version mismatch (built for v1.0.0)`,
+  by `token expired or rejected`, `version mismatch (built for v1.0.1)`,
   `disconnected`, `access denied` or `stale 40s`; `stale` also appears when
   no refresh has arrived for three refresh intervals).
   Next, the atespace shortcuts: `<0> all` and the first nine atespaces in
@@ -1810,7 +1810,7 @@ running actor's pod; you find out when you open an actor's logs.
 | `actors unavailable — try -a <atespace> or :atespace <name> · permission denied (can_list_actors)` | Listing actors in all atespaces needs a global viewer | Use `-a <atespace>` (or `:atespace <name>`) for an atespace you can view, or ask for global viewer |
 | `actors unavailable: <other reason>` on the Pulse, the Floor or actor table | The actor list call failed for that reason, for example an atespace that does not exist after `:atespace <name>` | Act on the reason shown; check the name with `:atespaces` |
 | Status shows `access denied` | Every ate-api list call (atespaces, actors, workers) was denied: the identity can see nothing in this scope | Scope to an atespace you can view with `-a` or `:atespace`, use `--token-file` with your own identity, or ask for viewer access; `kates doctor` lists what is missing |
-| Status shows `version mismatch (built for v1.0.0)` | ate-api does not know a call kates makes: the server runs another Substrate release | Use a kates built for the server's release (see [Compatibility](#compatibility)) |
+| Status shows `version mismatch (built for v1.0.1)` | ate-api does not know a call kates makes: the server runs another Substrate release | Use a kates built for the server's release (see [Compatibility](#compatibility)) |
 | `read bearer token file "<path>": no such file or directory` (or `… is empty`) at start | `--token-file` names a file that is missing or empty | Check the path; kates reads the file once at start and stops before connecting |
 | `workers hidden: permission denied (can_list_workers)` on the Floor | Listing workers needs a global viewer | Boxes still appear for workers your actors run on; ask for global viewer to see all workers and their capacity |
 | `denied: missing can_suspend` after `ctrl+s` (or `can_resume`, `can_revert`, `can_update`) | Mutations need editor on the actor's atespace | Ask for editor on that atespace, or use `--readonly` to avoid trying |
@@ -1893,10 +1893,10 @@ file fixes it without a restart. A token read from standard input cannot be
 refreshed; restart kates with a new one.
 
 **Does it work with pre-1.0 Substrate?**
-No. kates is built against Agent Substrate v1.0.0 exactly and does no runtime
+No. kates is built against Agent Substrate v1.0.1 exactly and does no runtime
 version negotiation. If the server does not know a call, the status shows
-`version mismatch (built for v1.0.0)` and the affected part says
-`server does not support this call; kates was built for Substrate v1.0.0`.
+`version mismatch (built for v1.0.1)` and the affected part says
+`server does not support this call; kates was built for Substrate v1.0.1`.
 See [Compatibility](#compatibility) for building against another release.
 
 **Why no `-o json`?**
@@ -1906,12 +1906,12 @@ keeps it small and its safety rules simple.
 
 ## Compatibility
 
-kates is built for **Agent Substrate v1.0.0** exactly: `go.mod` requires
-`go.ate.dev/substrate v1.0.0`, and that version is compiled in, shown by
+kates is built for **Agent Substrate v1.0.1** exactly: `go.mod` requires
+`go.ate.dev/substrate v1.0.1`, and that version is compiled in, shown by
 `kates version`, in the header and in the help dialog. There is no runtime
 negotiation, so client and server must match. If the server does not know a
 call, kates says
-`server does not support this call; kates was built for Substrate v1.0.0`.
+`server does not support this call; kates was built for Substrate v1.0.1`.
 
 To build for a newer Substrate release, bump the dependency, update the
 `Substrate` constant in `internal/version/version.go`, fix what the compiler

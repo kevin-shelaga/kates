@@ -43,8 +43,8 @@ func TestVersionCommand(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if got := strings.TrimSpace(out); !strings.HasSuffix(got, "(substrate v1.0.0)") {
-		t.Errorf("version output %q does not end with (substrate v1.0.0)", got)
+	if got := strings.TrimSpace(out); !strings.HasSuffix(got, "(substrate v1.0.1)") {
+		t.Errorf("version output %q does not end with (substrate v1.0.1)", got)
 	}
 }
 

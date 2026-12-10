@@ -43,22 +43,22 @@
 <rect x="686" y="221" width="9" height="19" fill="#5fd38d"/>
 <rect x="695" y="221" width="9" height="19" fill="#5fd38d"/>
 <rect x="704" y="221" width="9" height="19" fill="#5fd38d"/>
-<rect x="209" y="240" width="9" height="19" fill="#6e7681"/>
-<rect x="218" y="242.375" width="9" height="16.625" fill="#6e7681"/>
-<rect x="227" y="242.375" width="9" height="16.625" fill="#6e7681"/>
-<rect x="236" y="244.75" width="9" height="14.25" fill="#6e7681"/>
-<rect x="245" y="247.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="254" y="247.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="263" y="247.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="272" y="247.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="281" y="247.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="290" y="247.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="299" y="247.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="308" y="247.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="317" y="247.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="326" y="247.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="335" y="249.5" width="9" height="9.5" fill="#6e7681"/>
-<rect x="344" y="249.5" width="9" height="9.5" fill="#6e7681"/>
+<rect x="209" y="240" width="9" height="19" fill="#8a8a8a"/>
+<rect x="218" y="242.375" width="9" height="16.625" fill="#8a8a8a"/>
+<rect x="227" y="242.375" width="9" height="16.625" fill="#8a8a8a"/>
+<rect x="236" y="244.75" width="9" height="14.25" fill="#8a8a8a"/>
+<rect x="245" y="247.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="254" y="247.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="263" y="247.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="272" y="247.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="281" y="247.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="290" y="247.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="299" y="247.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="308" y="247.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="317" y="247.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="326" y="247.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="335" y="249.5" width="9" height="9.5" fill="#8a8a8a"/>
+<rect x="344" y="249.5" width="9" height="9.5" fill="#8a8a8a"/>
 <rect x="560" y="240" width="9" height="19" fill="#e5c07b"/>
 <rect x="569" y="240" width="9" height="19" fill="#e5c07b"/>
 <rect x="578" y="240" width="9" height="19" fill="#e5c07b"/>
@@ -224,7 +224,7 @@
 <text x="479" y="121.5" fill="#0087ff">&lt;w&gt;</text>
 <text x="515" y="121.5" fill="#c9d1d9">Workers</text>
 <text x="20" y="140.5" fill="#ffaf00">Substrate:</text>
-<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.0</text>
+<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.1</text>
 <text x="479" y="140.5" fill="#0087ff">&lt;t&gt;</text>
 <text x="515" y="140.5" fill="#c9d1d9">Templates</text>
 <text x="20" y="159.5" fill="#ffaf00">Actors:</text>
@@ -259,8 +259,8 @@
 <text x="182" y="235.5" fill="#1c2128">9</text>
 <text x="398" y="235.5" fill="#5fd38d">active</text>
 <text x="533" y="235.5" fill="#c9d1d9">2</text>
-<text x="47" y="254.5" fill="#6e7681">○</text>
-<text x="65" y="254.5" fill="#6e7681">suspended</text>
+<text x="47" y="254.5" fill="#8a8a8a">○</text>
+<text x="65" y="254.5" fill="#8a8a8a">suspended</text>
 <text x="182" y="254.5" fill="#c9d1d9">3</text>
 <text x="398" y="254.5" fill="#e5c07b">draining</text>
 <text x="533" y="254.5" fill="#c9d1d9">1</text>
@@ -269,11 +269,11 @@
 <text x="182" y="273.5" fill="#c9d1d9">2</text>
 <text x="398" y="273.5" fill="#f2545b">unavail.</text>
 <text x="533" y="273.5" fill="#c9d1d9">0</text>
-<text x="398" y="292.5" fill="#6e7681">pools</text>
-<text x="452" y="292.5" fill="#6e7681">1</text>
-<text x="470" y="292.5" fill="#6e7681">·</text>
-<text x="488" y="292.5" fill="#6e7681">3/3</text>
-<text x="524" y="292.5" fill="#6e7681">ready</text>
+<text x="398" y="292.5" fill="#8a8a8a">pools</text>
+<text x="452" y="292.5" fill="#8a8a8a">1</text>
+<text x="470" y="292.5" fill="#8a8a8a">·</text>
+<text x="488" y="292.5" fill="#8a8a8a">3/3</text>
+<text x="524" y="292.5" fill="#8a8a8a">ready</text>
 <text x="56" y="311.5" fill="#00ffff" font-weight="700">capacity</text>
 <text x="407" y="311.5" fill="#00ffff" font-weight="700">actors</text>
 <text x="470" y="311.5" fill="#00ffff" font-weight="700">by</text>
@@ -302,7 +302,7 @@
 <text x="686" y="406.5" fill="#c9d1d9">15%</text>
 <text x="56" y="425.5" fill="#00ffff" font-weight="700">recent</text>
 <text x="119" y="425.5" fill="#00ffff" font-weight="700">changes</text>
-<text x="47" y="444.5" fill="#6e7681">0s</text>
+<text x="47" y="444.5" fill="#8a8a8a">0s</text>
 <text x="101" y="444.5" fill="#87d7ff">support/summarizer-1</text>
 <text x="299" y="444.5" fill="#5fd38d">RESUMING</text>
 <text x="380" y="444.5" fill="#5fd38d">→</text>

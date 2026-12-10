@@ -69,7 +69,7 @@
 <text x="812" y="121.5" fill="#c9d1d9">Quit</text>
 <text x="1091" y="121.5" fill="#ffaf00">|_\_\__,_|\__\___/__/</text>
 <text x="20" y="140.5" fill="#ffaf00">Substrate:</text>
-<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.0</text>
+<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.1</text>
 <text x="488" y="140.5" fill="#0087ff">&lt;ctrl+d&gt;</text>
 <text x="569" y="140.5" fill="#c9d1d9">Delete</text>
 <text x="641" y="140.5" fill="#0087ff">&lt;o&gt;</text>
@@ -83,8 +83,8 @@
 <text x="263" y="159.5" fill="#ffffff" font-weight="700">·</text>
 <text x="281" y="159.5" fill="#ffffff" font-weight="700">1</text>
 <text x="299" y="159.5" fill="#ffffff" font-weight="700">crash</text>
-<text x="488" y="159.5" fill="#6e7681">&lt;0&gt;</text>
-<text x="524" y="159.5" fill="#6e7681">All</text>
+<text x="488" y="159.5" fill="#8a8a8a">&lt;0&gt;</text>
+<text x="524" y="159.5" fill="#8a8a8a">All</text>
 <text x="641" y="159.5" fill="#0087ff">&lt;g&gt;</text>
 <text x="677" y="159.5" fill="#c9d1d9">Tags</text>
 <text x="20" y="178.5" fill="#ffaf00">Status:</text>

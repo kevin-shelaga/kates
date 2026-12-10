@@ -48,10 +48,10 @@
 <text x="164" y="64.5" fill="#ffffff" font-weight="700">[RO]</text>
 <text x="362" y="64.5" fill="#e19ef5">&lt;0&gt;</text>
 <text x="398" y="64.5" fill="#ffffff" font-weight="700" text-decoration="underline">all</text>
-<text x="488" y="64.5" fill="#6e7681">&lt;ctrl+s&gt;</text>
-<text x="569" y="64.5" fill="#6e7681">Suspend</text>
-<text x="650" y="64.5" fill="#6e7681">&lt;ctrl+d&gt;</text>
-<text x="731" y="64.5" fill="#6e7681">Delete</text>
+<text x="488" y="64.5" fill="#8a8a8a">&lt;ctrl+s&gt;</text>
+<text x="569" y="64.5" fill="#8a8a8a">Suspend</text>
+<text x="650" y="64.5" fill="#8a8a8a">&lt;ctrl+d&gt;</text>
+<text x="731" y="64.5" fill="#8a8a8a">Delete</text>
 <text x="866" y="64.5" fill="#0087ff">&lt;s&gt;</text>
 <text x="902" y="64.5" fill="#c9d1d9">Atespaces</text>
 <text x="1001" y="64.5" fill="#0087ff">&lt;q&gt;</text>
@@ -60,8 +60,8 @@
 <text x="119" y="83.5" fill="#ffffff" font-weight="700">demo</text>
 <text x="362" y="83.5" fill="#e19ef5">&lt;1&gt;</text>
 <text x="398" y="83.5" fill="#c9d1d9">research</text>
-<text x="488" y="83.5" fill="#6e7681">&lt;r&gt;</text>
-<text x="524" y="83.5" fill="#6e7681">Resume</text>
+<text x="488" y="83.5" fill="#8a8a8a">&lt;r&gt;</text>
+<text x="524" y="83.5" fill="#8a8a8a">Resume</text>
 <text x="650" y="83.5" fill="#0087ff">&lt;x&gt;</text>
 <text x="686" y="83.5" fill="#c9d1d9">Egress</text>
 <text x="866" y="83.5" fill="#0087ff">&lt;o&gt;</text>
@@ -70,10 +70,10 @@
 <text x="119" y="102.5" fill="#ffffff" font-weight="700">all</text>
 <text x="362" y="102.5" fill="#e19ef5">&lt;2&gt;</text>
 <text x="398" y="102.5" fill="#c9d1d9">support</text>
-<text x="488" y="102.5" fill="#6e7681">&lt;v&gt;</text>
-<text x="524" y="102.5" fill="#6e7681">Revert</text>
-<text x="650" y="102.5" fill="#6e7681">&lt;shift+f&gt;</text>
-<text x="740" y="102.5" fill="#6e7681">Port-Forward</text>
+<text x="488" y="102.5" fill="#8a8a8a">&lt;v&gt;</text>
+<text x="524" y="102.5" fill="#8a8a8a">Revert</text>
+<text x="650" y="102.5" fill="#8a8a8a">&lt;shift+f&gt;</text>
+<text x="740" y="102.5" fill="#8a8a8a">Port-Forward</text>
 <text x="866" y="102.5" fill="#0087ff">&lt;g&gt;</text>
 <text x="902" y="102.5" fill="#c9d1d9">Tags</text>
 <text x="20" y="121.5" fill="#ffaf00">Kates:</text>
@@ -85,7 +85,7 @@
 <text x="866" y="121.5" fill="#0087ff">&lt;/&gt;</text>
 <text x="902" y="121.5" fill="#c9d1d9">Filter</text>
 <text x="20" y="140.5" fill="#ffaf00">Substrate:</text>
-<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.0</text>
+<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.1</text>
 <text x="488" y="140.5" fill="#0087ff">&lt;y&gt;</text>
 <text x="524" y="140.5" fill="#c9d1d9">YAML</text>
 <text x="650" y="140.5" fill="#0087ff">&lt;a&gt;</text>
@@ -101,8 +101,8 @@
 <text x="263" y="159.5" fill="#ffffff" font-weight="700">·</text>
 <text x="281" y="159.5" fill="#ffffff" font-weight="700">1</text>
 <text x="299" y="159.5" fill="#ffffff" font-weight="700">crash</text>
-<text x="488" y="159.5" fill="#6e7681">&lt;e&gt;</text>
-<text x="524" y="159.5" fill="#6e7681">Edit</text>
+<text x="488" y="159.5" fill="#8a8a8a">&lt;e&gt;</text>
+<text x="524" y="159.5" fill="#8a8a8a">Edit</text>
 <text x="650" y="159.5" fill="#0087ff">&lt;w&gt;</text>
 <text x="686" y="159.5" fill="#c9d1d9">Workers</text>
 <text x="866" y="159.5" fill="#0087ff">&lt;p&gt;</text>
@@ -110,8 +110,8 @@
 <text x="20" y="178.5" fill="#ffaf00">Status:</text>
 <text x="119" y="178.5" fill="#ffffff" font-weight="700">⟳</text>
 <text x="137" y="178.5" fill="#ffffff" font-weight="700">2s</text>
-<text x="488" y="178.5" fill="#6e7681">&lt;space&gt;</text>
-<text x="560" y="178.5" fill="#6e7681">Mark</text>
+<text x="488" y="178.5" fill="#8a8a8a">&lt;space&gt;</text>
+<text x="560" y="178.5" fill="#8a8a8a">Mark</text>
 <text x="650" y="178.5" fill="#0087ff">&lt;t&gt;</text>
 <text x="686" y="178.5" fill="#c9d1d9">Templates</text>
 <text x="866" y="178.5" fill="#0087ff">&lt;?&gt;</text>
@@ -174,11 +174,11 @@
 <text x="110" y="368.5" fill="#f2545b" font-weight="700">✖</text>
 <text x="128" y="368.5" fill="#c9d1d9">summarizer-0</text>
 <text x="29" y="387.5" fill="#c9d1d9">parked</text>
-<text x="110" y="387.5" fill="#6e7681">○</text>
+<text x="110" y="387.5" fill="#8a8a8a">○</text>
 <text x="128" y="387.5" fill="#c9d1d9">scanner-0</text>
-<text x="227" y="387.5" fill="#6e7681">○</text>
+<text x="227" y="387.5" fill="#8a8a8a">○</text>
 <text x="245" y="387.5" fill="#c9d1d9">archive-0</text>
-<text x="344" y="387.5" fill="#6e7681">○</text>
+<text x="344" y="387.5" fill="#8a8a8a">○</text>
 <text x="362" y="387.5" fill="#c9d1d9">summarizer-1</text>
 <text x="29" y="406.5" fill="#c9d1d9">▸</text>
 <text x="47" y="406.5" fill="#c9d1d9">research/builder-0</text>

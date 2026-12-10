@@ -39,8 +39,8 @@
 <text x="119" y="102.5" fill="#ffffff" font-weight="700">all</text>
 <text x="362" y="102.5" fill="#e19ef5">&lt;2&gt;</text>
 <text x="398" y="102.5" fill="#c9d1d9">support</text>
-<text x="488" y="102.5" fill="#6e7681">&lt;n&gt;</text>
-<text x="524" y="102.5" fill="#6e7681">New</text>
+<text x="488" y="102.5" fill="#8a8a8a">&lt;n&gt;</text>
+<text x="524" y="102.5" fill="#8a8a8a">New</text>
 <text x="1091" y="102.5" fill="#ffaf00">|</text>
 <text x="1109" y="102.5" fill="#ffaf00">/</text>
 <text x="1127" y="102.5" fill="#ffaf00">/</text>
@@ -54,7 +54,7 @@
 <text x="569" y="121.5" fill="#c9d1d9">Delete</text>
 <text x="1091" y="121.5" fill="#ffaf00">|_\_\__,_|\__\___/__/</text>
 <text x="20" y="140.5" fill="#ffaf00">Substrate:</text>
-<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.0</text>
+<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.1</text>
 <text x="488" y="140.5" fill="#0087ff">&lt;esc&gt;</text>
 <text x="542" y="140.5" fill="#c9d1d9">Back</text>
 <text x="20" y="159.5" fill="#ffaf00">Actors:</text>

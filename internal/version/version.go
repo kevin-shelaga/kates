@@ -5,7 +5,7 @@ package version
 var Version = "dev"
 
 // Substrate is the Agent Substrate release kates is built against.
-const Substrate = "v1.0.0"
+const Substrate = "v1.0.1"
 
 // String returns the human-readable version line.
 func String() string {

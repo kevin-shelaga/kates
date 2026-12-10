@@ -77,7 +77,7 @@ func TestStatusVersionMismatch(t *testing.T) {
 	v.Workers.Err = &substrate.Error{Kind: substrate.ErrMismatch, Msg: "server does not support this call"}
 	m, _ = update(t, m, viewMsg{view: v})
 	want := "version mismatch (built for " + version.Substrate + ")"
-	if version.Substrate != "v1.0.0" {
+	if version.Substrate != "v1.0.1" {
 		t.Fatalf("version.Substrate = %q", version.Substrate)
 	}
 	for _, h := range []string{m.header(120), m.header(minWidth)} {

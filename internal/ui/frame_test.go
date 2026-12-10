@@ -28,7 +28,7 @@ func TestHeaderShowsFacts(t *testing.T) {
 	m, _ := newActionApp(t, false)
 	m, _ = update(t, m, size(140, 40))
 	h := strings.Join(headerLines(t, m), "\n")
-	for _, want := range []string{"Context:", "demo [RW]", "Identity:", "Atespace:", "all", "Kates:", "Substrate:", "v1.0.0", "Actors:", "Status:", "⟳ 2s", "run · ", "crash"} {
+	for _, want := range []string{"Context:", "demo [RW]", "Identity:", "Atespace:", "all", "Kates:", "Substrate:", "v1.0.1", "Actors:", "Status:", "⟳ 2s", "run · ", "crash"} {
 		if !strings.Contains(h, want) {
 			t.Errorf("header lacks %q:\n%s", want, h)
 		}

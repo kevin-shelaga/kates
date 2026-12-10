@@ -15,7 +15,7 @@
 <rect x="1064" y="221" width="9" height="19" fill="#56c2d6"/>
 <rect x="1073" y="221" width="9" height="19" fill="#56c2d6"/>
 <rect x="1082" y="221" width="9" height="19" fill="#56c2d6"/>
-<rect x="209" y="240" width="9" height="19" fill="#6e7681"/>
+<rect x="209" y="240" width="9" height="19" fill="#8a8a8a"/>
 <rect x="1055" y="240" width="9" height="19" fill="#56c2d6"/>
 <rect x="209" y="259" width="9" height="19" fill="#f2545b"/>
 <rect x="1055" y="259" width="9" height="19" fill="#56c2d6"/>
@@ -66,7 +66,7 @@
 <text x="308" y="83.5" fill="#c9d1d9">kates</text>
 <text x="362" y="83.5" fill="#c9d1d9">dev</text>
 <text x="398" y="83.5" fill="#c9d1d9">(substrate</text>
-<text x="497" y="83.5" fill="#c9d1d9">v1.0.0)</text>
+<text x="497" y="83.5" fill="#c9d1d9">v1.0.1)</text>
 <text x="1091" y="83.5" fill="#ffaf00">|</text>
 <text x="1109" y="83.5" fill="#ffaf00">|____</text>
 <text x="1163" y="83.5" fill="#ffaf00">_|</text>
@@ -87,7 +87,7 @@
 <text x="308" y="121.5" fill="#c9d1d9">move</text>
 <text x="1091" y="121.5" fill="#ffaf00">|_\_\__,_|\__\___/__/</text>
 <text x="20" y="140.5" fill="#ffaf00">Substrate:</text>
-<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.0</text>
+<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.1</text>
 <text x="326" y="140.5" fill="#c9d1d9">←↓↑→</text>
 <text x="371" y="140.5" fill="#c9d1d9">/</text>
 <text x="389" y="140.5" fill="#c9d1d9">h</text>
@@ -172,8 +172,8 @@
 <text x="911" y="235.5" fill="#c9d1d9">or</text>
 <text x="938" y="235.5" fill="#c9d1d9">sync)</text>
 <text x="1010" y="235.5" fill="#c9d1d9">/60</text>
-<text x="47" y="254.5" fill="#6e7681">○</text>
-<text x="65" y="254.5" fill="#6e7681">suspended</text>
+<text x="47" y="254.5" fill="#8a8a8a">○</text>
+<text x="65" y="254.5" fill="#8a8a8a">suspended</text>
 <text x="182" y="254.5" fill="#c9d1d9">3</text>
 <text x="326" y="254.5" fill="#c9d1d9">r</text>
 <text x="344" y="254.5" fill="#c9d1d9">/</text>
@@ -326,11 +326,11 @@
 <text x="812" y="520.5" fill="#c9d1d9">end;</text>
 <text x="857" y="520.5" fill="#c9d1d9">←→</text>
 <text x="884" y="520.5" fill="#c9d1d9">sideways</text>
-<text x="47" y="539.5" fill="#6e7681">no</text>
-<text x="74" y="539.5" fill="#6e7681">changes</text>
-<text x="146" y="539.5" fill="#6e7681">since</text>
-<text x="200" y="539.5" fill="#6e7681">kates</text>
-<text x="254" y="539.5" fill="#6e7681">star</text>
+<text x="47" y="539.5" fill="#8a8a8a">no</text>
+<text x="74" y="539.5" fill="#8a8a8a">changes</text>
+<text x="146" y="539.5" fill="#8a8a8a">since</text>
+<text x="200" y="539.5" fill="#8a8a8a">kates</text>
+<text x="254" y="539.5" fill="#8a8a8a">star</text>
 <text x="326" y="539.5" fill="#c9d1d9">s</text>
 <text x="344" y="539.5" fill="#c9d1d9">w</text>
 <text x="362" y="539.5" fill="#c9d1d9">t</text>

@@ -413,7 +413,7 @@ func TestErrorMapping(t *testing.T) {
 		{"failed precondition", status.Error(codes.FailedPrecondition, "actor has no local snapshot"), substrate.ErrOther, "", "actor has no local snapshot"},
 		{"unavailable", status.Error(codes.Unavailable, "down"), substrate.ErrUnavailable, "", "down"},
 		{"deadline", status.Error(codes.DeadlineExceeded, "slow"), substrate.ErrUnavailable, "", "slow"},
-		{"unimplemented", status.Error(codes.Unimplemented, "x"), substrate.ErrMismatch, "", "kates was built for Substrate v1.0.0"},
+		{"unimplemented", status.Error(codes.Unimplemented, "x"), substrate.ErrMismatch, "", "kates was built for Substrate v1.0.1"},
 		{"not found", status.Error(codes.NotFound, "gone"), substrate.ErrNotFound, "", "gone"},
 	}
 	for _, tc := range cases {

@@ -60,8 +60,8 @@
 <text x="119" y="83.5" fill="#ffffff" font-weight="700">demo</text>
 <text x="362" y="83.5" fill="#e19ef5">&lt;1&gt;</text>
 <text x="398" y="83.5" fill="#c9d1d9">research</text>
-<text x="488" y="83.5" fill="#6e7681">&lt;r&gt;</text>
-<text x="524" y="83.5" fill="#6e7681">Resume</text>
+<text x="488" y="83.5" fill="#8a8a8a">&lt;r&gt;</text>
+<text x="524" y="83.5" fill="#8a8a8a">Resume</text>
 <text x="650" y="83.5" fill="#0087ff">&lt;x&gt;</text>
 <text x="686" y="83.5" fill="#c9d1d9">Egress</text>
 <text x="866" y="83.5" fill="#0087ff">&lt;o&gt;</text>
@@ -85,7 +85,7 @@
 <text x="866" y="121.5" fill="#0087ff">&lt;/&gt;</text>
 <text x="902" y="121.5" fill="#c9d1d9">Filter</text>
 <text x="20" y="140.5" fill="#ffaf00">Substrate:</text>
-<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.0</text>
+<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.1</text>
 <text x="488" y="140.5" fill="#0087ff">&lt;y&gt;</text>
 <text x="524" y="140.5" fill="#c9d1d9">YAML</text>
 <text x="650" y="140.5" fill="#0087ff">&lt;a&gt;</text>
@@ -175,9 +175,9 @@
 <text x="128" y="368.5" fill="#c9d1d9">summarizer-0</text>
 <text x="605" y="368.5" fill="#00ffff" font-weight="700">&lt;Suspend&gt;</text>
 <text x="29" y="387.5" fill="#c9d1d9">parked</text>
-<text x="110" y="387.5" fill="#6e7681">○</text>
+<text x="110" y="387.5" fill="#8a8a8a">○</text>
 <text x="128" y="387.5" fill="#c9d1d9">scanner-0</text>
-<text x="227" y="387.5" fill="#6e7681">○</text>
+<text x="227" y="387.5" fill="#8a8a8a">○</text>
 <text x="245" y="387.5" fill="#c9d1d9">archi</text>
 <text x="308" y="387.5" fill="#c9d1d9">Suspend</text>
 <text x="380" y="387.5" fill="#c9d1d9">research/builder-0?</text>

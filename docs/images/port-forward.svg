@@ -19,8 +19,8 @@
 <text x="164" y="64.5" fill="#ffffff" font-weight="700">[RW]</text>
 <text x="353" y="64.5" fill="#e19ef5">&lt;0&gt;</text>
 <text x="389" y="64.5" fill="#c9d1d9">all</text>
-<text x="479" y="64.5" fill="#6e7681">&lt;ctrl+s&gt;</text>
-<text x="560" y="64.5" fill="#6e7681">Suspend</text>
+<text x="479" y="64.5" fill="#8a8a8a">&lt;ctrl+s&gt;</text>
+<text x="560" y="64.5" fill="#8a8a8a">Suspend</text>
 <text x="641" y="64.5" fill="#0087ff">&lt;ctrl+d&gt;</text>
 <text x="722" y="64.5" fill="#c9d1d9">Delete</text>
 <text x="857" y="64.5" fill="#0087ff">&lt;w&gt;</text>
@@ -53,18 +53,18 @@
 <text x="1028" y="102.5" fill="#c9d1d9">Quit</text>
 <text x="20" y="121.5" fill="#ffaf00">Kates:</text>
 <text x="119" y="121.5" fill="#ffffff" font-weight="700">dev</text>
-<text x="479" y="121.5" fill="#6e7681">&lt;l&gt;</text>
-<text x="515" y="121.5" fill="#6e7681">Logs</text>
+<text x="479" y="121.5" fill="#8a8a8a">&lt;l&gt;</text>
+<text x="515" y="121.5" fill="#8a8a8a">Logs</text>
 <text x="641" y="121.5" fill="#0087ff">&lt;n&gt;</text>
 <text x="677" y="121.5" fill="#c9d1d9">New</text>
 <text x="857" y="121.5" fill="#0087ff">&lt;o&gt;</text>
 <text x="893" y="121.5" fill="#c9d1d9">Pools</text>
 <text x="20" y="140.5" fill="#ffaf00">Substrate:</text>
-<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.0</text>
+<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.1</text>
 <text x="479" y="140.5" fill="#0087ff">&lt;y&gt;</text>
 <text x="515" y="140.5" fill="#c9d1d9">YAML</text>
-<text x="641" y="140.5" fill="#6e7681">&lt;enter&gt;</text>
-<text x="713" y="140.5" fill="#6e7681">Open</text>
+<text x="641" y="140.5" fill="#8a8a8a">&lt;enter&gt;</text>
+<text x="713" y="140.5" fill="#8a8a8a">Open</text>
 <text x="857" y="140.5" fill="#0087ff">&lt;g&gt;</text>
 <text x="893" y="140.5" fill="#c9d1d9">Tags</text>
 <text x="20" y="159.5" fill="#ffaf00">Actors:</text>
@@ -146,8 +146,8 @@
 <text x="308" y="349.5" fill="#c9d1d9">Address:</text>
 <text x="398" y="349.5" fill="#c9d1d9">127.0.0.1</text>
 <text x="29" y="368.5" fill="#87d7ff">summarizer-1</text>
-<text x="155" y="368.5" fill="#6e7681">○</text>
-<text x="173" y="368.5" fill="#6e7681">SUSPENDED</text>
+<text x="155" y="368.5" fill="#8a8a8a">○</text>
+<text x="173" y="368.5" fill="#8a8a8a">SUSPENDED</text>
 <text x="272" y="368.5" fill="#87d7ff">—</text>
 <text x="308" y="368.5" fill="#c9d1d9">Ports:</text>
 <text x="398" y="368.5" fill="#c9d1d9">8000:80</text>

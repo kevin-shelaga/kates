@@ -61,29 +61,29 @@
 <rect x="1064" y="240" width="9" height="19" fill="#56c2d6"/>
 <rect x="1073" y="240" width="9" height="19" fill="#56c2d6"/>
 <rect x="1082" y="240" width="9" height="19" fill="#56c2d6"/>
-<rect x="209" y="266.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="218" y="263.75" width="9" height="14.25" fill="#6e7681"/>
-<rect x="227" y="263.75" width="9" height="14.25" fill="#6e7681"/>
-<rect x="236" y="261.375" width="9" height="16.625" fill="#6e7681"/>
-<rect x="245" y="261.375" width="9" height="16.625" fill="#6e7681"/>
-<rect x="254" y="261.375" width="9" height="16.625" fill="#6e7681"/>
-<rect x="263" y="259" width="9" height="19" fill="#6e7681"/>
-<rect x="272" y="259" width="9" height="19" fill="#6e7681"/>
-<rect x="281" y="261.375" width="9" height="16.625" fill="#6e7681"/>
-<rect x="290" y="261.375" width="9" height="16.625" fill="#6e7681"/>
-<rect x="299" y="263.75" width="9" height="14.25" fill="#6e7681"/>
-<rect x="308" y="266.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="317" y="266.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="326" y="266.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="335" y="266.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="344" y="266.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="353" y="266.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="362" y="266.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="371" y="266.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="380" y="266.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="389" y="266.125" width="9" height="11.875" fill="#6e7681"/>
-<rect x="398" y="268.5" width="9" height="9.5" fill="#6e7681"/>
-<rect x="407" y="268.5" width="9" height="9.5" fill="#6e7681"/>
+<rect x="209" y="266.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="218" y="263.75" width="9" height="14.25" fill="#8a8a8a"/>
+<rect x="227" y="263.75" width="9" height="14.25" fill="#8a8a8a"/>
+<rect x="236" y="261.375" width="9" height="16.625" fill="#8a8a8a"/>
+<rect x="245" y="261.375" width="9" height="16.625" fill="#8a8a8a"/>
+<rect x="254" y="261.375" width="9" height="16.625" fill="#8a8a8a"/>
+<rect x="263" y="259" width="9" height="19" fill="#8a8a8a"/>
+<rect x="272" y="259" width="9" height="19" fill="#8a8a8a"/>
+<rect x="281" y="261.375" width="9" height="16.625" fill="#8a8a8a"/>
+<rect x="290" y="261.375" width="9" height="16.625" fill="#8a8a8a"/>
+<rect x="299" y="263.75" width="9" height="14.25" fill="#8a8a8a"/>
+<rect x="308" y="266.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="317" y="266.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="326" y="266.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="335" y="266.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="344" y="266.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="353" y="266.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="362" y="266.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="371" y="266.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="380" y="266.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="389" y="266.125" width="9" height="11.875" fill="#8a8a8a"/>
+<rect x="398" y="268.5" width="9" height="9.5" fill="#8a8a8a"/>
+<rect x="407" y="268.5" width="9" height="9.5" fill="#8a8a8a"/>
 <rect x="623" y="259" width="9" height="19" fill="#e5c07b"/>
 <rect x="632" y="259" width="9" height="19" fill="#e5c07b"/>
 <rect x="641" y="259" width="9" height="19" fill="#e5c07b"/>
@@ -378,8 +378,8 @@
 <text x="551" y="64.5" fill="#c9d1d9">Open</text>
 <text x="614" y="64.5" fill="#0087ff">&lt;g&gt;</text>
 <text x="650" y="64.5" fill="#c9d1d9">Tags</text>
-<text x="776" y="64.5" fill="#6e7681">&lt;y&gt;</text>
-<text x="812" y="64.5" fill="#6e7681">YAML</text>
+<text x="776" y="64.5" fill="#8a8a8a">&lt;y&gt;</text>
+<text x="812" y="64.5" fill="#8a8a8a">YAML</text>
 <text x="1100" y="64.5" fill="#ffaf00">_</text>
 <text x="1181" y="64.5" fill="#ffaf00">_</text>
 <text x="20" y="83.5" fill="#ffaf00">Identity:</text>
@@ -390,8 +390,8 @@
 <text x="533" y="83.5" fill="#c9d1d9">Panel</text>
 <text x="614" y="83.5" fill="#0087ff">&lt;/&gt;</text>
 <text x="650" y="83.5" fill="#c9d1d9">Filter</text>
-<text x="776" y="83.5" fill="#6e7681">&lt;e&gt;</text>
-<text x="812" y="83.5" fill="#6e7681">Edit</text>
+<text x="776" y="83.5" fill="#8a8a8a">&lt;e&gt;</text>
+<text x="812" y="83.5" fill="#8a8a8a">Edit</text>
 <text x="1091" y="83.5" fill="#ffaf00">|</text>
 <text x="1109" y="83.5" fill="#ffaf00">|____</text>
 <text x="1163" y="83.5" fill="#ffaf00">_|</text>
@@ -406,8 +406,8 @@
 <text x="515" y="102.5" fill="#c9d1d9">Actors</text>
 <text x="614" y="102.5" fill="#0087ff">&lt;:&gt;</text>
 <text x="650" y="102.5" fill="#c9d1d9">Command</text>
-<text x="776" y="102.5" fill="#6e7681">&lt;space&gt;</text>
-<text x="848" y="102.5" fill="#6e7681">Mark</text>
+<text x="776" y="102.5" fill="#8a8a8a">&lt;space&gt;</text>
+<text x="848" y="102.5" fill="#8a8a8a">Mark</text>
 <text x="1091" y="102.5" fill="#ffaf00">|</text>
 <text x="1109" y="102.5" fill="#ffaf00">/</text>
 <text x="1127" y="102.5" fill="#ffaf00">/</text>
@@ -419,17 +419,17 @@
 <text x="119" y="121.5" fill="#ffffff" font-weight="700">dev</text>
 <text x="479" y="121.5" fill="#0087ff">&lt;w&gt;</text>
 <text x="515" y="121.5" fill="#c9d1d9">Workers</text>
-<text x="614" y="121.5" fill="#6e7681">&lt;ctrl+s&gt;</text>
-<text x="695" y="121.5" fill="#6e7681">Suspend</text>
-<text x="776" y="121.5" fill="#6e7681">&lt;ctrl+d&gt;</text>
-<text x="857" y="121.5" fill="#6e7681">Delete</text>
+<text x="614" y="121.5" fill="#8a8a8a">&lt;ctrl+s&gt;</text>
+<text x="695" y="121.5" fill="#8a8a8a">Suspend</text>
+<text x="776" y="121.5" fill="#8a8a8a">&lt;ctrl+d&gt;</text>
+<text x="857" y="121.5" fill="#8a8a8a">Delete</text>
 <text x="1091" y="121.5" fill="#ffaf00">|_\_\__,_|\__\___/__/</text>
 <text x="20" y="140.5" fill="#ffaf00">Substrate:</text>
-<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.0</text>
+<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.1</text>
 <text x="479" y="140.5" fill="#0087ff">&lt;t&gt;</text>
 <text x="515" y="140.5" fill="#c9d1d9">Templates</text>
-<text x="614" y="140.5" fill="#6e7681">&lt;r&gt;</text>
-<text x="650" y="140.5" fill="#6e7681">Resume</text>
+<text x="614" y="140.5" fill="#8a8a8a">&lt;r&gt;</text>
+<text x="650" y="140.5" fill="#8a8a8a">Resume</text>
 <text x="776" y="140.5" fill="#0087ff">&lt;?&gt;</text>
 <text x="812" y="140.5" fill="#c9d1d9">Help</text>
 <text x="20" y="159.5" fill="#ffaf00">Actors:</text>
@@ -443,8 +443,8 @@
 <text x="290" y="159.5" fill="#ffffff" font-weight="700">crash</text>
 <text x="479" y="159.5" fill="#0087ff">&lt;s&gt;</text>
 <text x="515" y="159.5" fill="#c9d1d9">Atespaces</text>
-<text x="614" y="159.5" fill="#6e7681">&lt;v&gt;</text>
-<text x="650" y="159.5" fill="#6e7681">Revert</text>
+<text x="614" y="159.5" fill="#8a8a8a">&lt;v&gt;</text>
+<text x="650" y="159.5" fill="#8a8a8a">Revert</text>
 <text x="776" y="159.5" fill="#0087ff">&lt;q&gt;</text>
 <text x="812" y="159.5" fill="#c9d1d9">Quit</text>
 <text x="20" y="178.5" fill="#ffaf00">Status:</text>
@@ -452,11 +452,11 @@
 <text x="137" y="178.5" fill="#ffffff" font-weight="700">2s</text>
 <text x="479" y="178.5" fill="#0087ff">&lt;o&gt;</text>
 <text x="515" y="178.5" fill="#c9d1d9">Pools</text>
-<text x="614" y="178.5" fill="#6e7681">&lt;l&gt;</text>
-<text x="650" y="178.5" fill="#6e7681">Logs</text>
+<text x="614" y="178.5" fill="#8a8a8a">&lt;l&gt;</text>
+<text x="650" y="178.5" fill="#8a8a8a">Logs</text>
 <text x="20" y="197.5" fill="#c9d1d9">:actors</text>
 <text x="92" y="197.5" fill="#c9d1d9">su</text>
-<text x="119" y="197.5" fill="#6e7681">pport</text>
+<text x="119" y="197.5" fill="#8a8a8a">pport</text>
 <text x="605" y="216.5" fill="#00ffff" font-weight="700">pulse(all)</text>
 <text x="29" y="235.5" fill="#00ffff">┏</text>
 <text x="56" y="235.5" fill="#ffffff" font-weight="700" text-decoration="underline">actors</text>
@@ -476,8 +476,8 @@
 <text x="596" y="254.5" fill="#c9d1d9">2</text>
 <text x="875" y="254.5" fill="#ffaf00">slots</text>
 <text x="992" y="254.5" fill="#c9d1d9">11/60</text>
-<text x="47" y="273.5" fill="#6e7681">○</text>
-<text x="65" y="273.5" fill="#6e7681">suspended</text>
+<text x="47" y="273.5" fill="#8a8a8a">○</text>
+<text x="65" y="273.5" fill="#8a8a8a">suspended</text>
 <text x="182" y="273.5" fill="#c9d1d9">3</text>
 <text x="461" y="273.5" fill="#e5c07b">draining</text>
 <text x="596" y="273.5" fill="#c9d1d9">1</text>
@@ -490,11 +490,11 @@
 <text x="596" y="292.5" fill="#c9d1d9">0</text>
 <text x="875" y="292.5" fill="#ffaf00">mem</text>
 <text x="1010" y="292.5" fill="#c9d1d9">10%</text>
-<text x="461" y="311.5" fill="#6e7681">pools</text>
-<text x="515" y="311.5" fill="#6e7681">1</text>
-<text x="533" y="311.5" fill="#6e7681">·</text>
-<text x="551" y="311.5" fill="#6e7681">3/3</text>
-<text x="587" y="311.5" fill="#6e7681">ready</text>
+<text x="461" y="311.5" fill="#8a8a8a">pools</text>
+<text x="515" y="311.5" fill="#8a8a8a">1</text>
+<text x="533" y="311.5" fill="#8a8a8a">·</text>
+<text x="551" y="311.5" fill="#8a8a8a">3/3</text>
+<text x="587" y="311.5" fill="#8a8a8a">ready</text>
 <text x="29" y="330.5" fill="#00ffff">┗</text>
 <text x="425" y="330.5" fill="#00ffff">┛</text>
 <text x="56" y="349.5" fill="#00ffff" font-weight="700">actors</text>
@@ -536,7 +536,7 @@
 <text x="821" y="501.5" fill="#c9d1d9">1</text>
 <text x="56" y="539.5" fill="#00ffff" font-weight="700">recent</text>
 <text x="119" y="539.5" fill="#00ffff" font-weight="700">changes</text>
-<text x="47" y="558.5" fill="#6e7681">0s</text>
+<text x="47" y="558.5" fill="#8a8a8a">0s</text>
 <text x="101" y="558.5" fill="#87d7ff">support/summarizer-1</text>
 <text x="299" y="558.5" fill="#5fd38d">RESUMING</text>
 <text x="380" y="558.5" fill="#5fd38d">→</text>
@@ -544,7 +544,7 @@
 <text x="416" y="558.5" fill="#5fd38d">RUNNING</text>
 <text x="497" y="558.5" fill="#5fd38d">on</text>
 <text x="524" y="558.5" fill="#5fd38d">pool-a/pool-a-0-fplln</text>
-<text x="47" y="577.5" fill="#6e7681">2s</text>
+<text x="47" y="577.5" fill="#8a8a8a">2s</text>
 <text x="101" y="577.5" fill="#87d7ff">support/summarizer-1</text>
 <text x="299" y="577.5" fill="#56c2d6">SUSPENDED</text>
 <text x="389" y="577.5" fill="#56c2d6">→</text>
@@ -552,7 +552,7 @@
 <text x="425" y="577.5" fill="#56c2d6">RESUMING</text>
 <text x="515" y="577.5" fill="#56c2d6">on</text>
 <text x="542" y="577.5" fill="#56c2d6">pool-a/pool-a-0-fplln</text>
-<text x="47" y="596.5" fill="#6e7681">4s</text>
+<text x="47" y="596.5" fill="#8a8a8a">4s</text>
 <text x="101" y="596.5" fill="#87d7ff">support/archive-0</text>
 <text x="299" y="596.5" fill="#5fd38d">SUSPENDED</text>
 <text x="389" y="596.5" fill="#5fd38d">→</text>
@@ -560,7 +560,7 @@
 <text x="425" y="596.5" fill="#5fd38d">RUNNING</text>
 <text x="506" y="596.5" fill="#5fd38d">on</text>
 <text x="533" y="596.5" fill="#5fd38d">pool-a/pool-a-0-fplln</text>
-<text x="47" y="615.5" fill="#6e7681">8s</text>
+<text x="47" y="615.5" fill="#8a8a8a">8s</text>
 <text x="101" y="615.5" fill="#87d7ff">research/builder-0</text>
 <text x="299" y="615.5" fill="#f2545b" font-weight="700">RUNNING</text>
 <text x="371" y="615.5" fill="#f2545b" font-weight="700">→</text>
@@ -572,19 +572,19 @@
 <text x="641" y="615.5" fill="#f2545b" font-weight="700">killed</text>
 <text x="704" y="615.5" fill="#f2545b" font-weight="700">by</text>
 <text x="731" y="615.5" fill="#f2545b" font-weight="700">supervisor</text>
-<text x="47" y="634.5" fill="#6e7681">10s</text>
+<text x="47" y="634.5" fill="#8a8a8a">10s</text>
 <text x="101" y="634.5" fill="#87d7ff">support/frontend-2</text>
-<text x="299" y="634.5" fill="#6e7681">REVERTING</text>
-<text x="389" y="634.5" fill="#6e7681">→</text>
-<text x="407" y="634.5" fill="#6e7681">○</text>
-<text x="425" y="634.5" fill="#6e7681">SUSPENDED</text>
-<text x="47" y="653.5" fill="#6e7681">12s</text>
+<text x="299" y="634.5" fill="#8a8a8a">REVERTING</text>
+<text x="389" y="634.5" fill="#8a8a8a">→</text>
+<text x="407" y="634.5" fill="#8a8a8a">○</text>
+<text x="425" y="634.5" fill="#8a8a8a">SUSPENDED</text>
+<text x="47" y="653.5" fill="#8a8a8a">12s</text>
 <text x="101" y="653.5" fill="#87d7ff">support/frontend-2</text>
 <text x="299" y="653.5" fill="#c678dd">CRASHED</text>
 <text x="371" y="653.5" fill="#c678dd">→</text>
 <text x="389" y="653.5" fill="#c678dd">↺</text>
 <text x="407" y="653.5" fill="#c678dd">REVERTING</text>
-<text x="47" y="672.5" fill="#6e7681">16s</text>
+<text x="47" y="672.5" fill="#8a8a8a">16s</text>
 <text x="101" y="672.5" fill="#87d7ff">support/frontend-2</text>
 <text x="299" y="672.5" fill="#f2545b" font-weight="700">RUNNING</text>
 <text x="371" y="672.5" fill="#f2545b" font-weight="700">→</text>
@@ -596,7 +596,7 @@
 <text x="641" y="672.5" fill="#f2545b" font-weight="700">killed</text>
 <text x="704" y="672.5" fill="#f2545b" font-weight="700">by</text>
 <text x="731" y="672.5" fill="#f2545b" font-weight="700">supervisor</text>
-<text x="47" y="691.5" fill="#6e7681">18s</text>
+<text x="47" y="691.5" fill="#8a8a8a">18s</text>
 <text x="101" y="691.5" fill="#87d7ff">research/builder-0</text>
 <text x="299" y="691.5" fill="#5fd38d">SUSPENDED</text>
 <text x="389" y="691.5" fill="#5fd38d">→</text>
@@ -604,7 +604,7 @@
 <text x="425" y="691.5" fill="#5fd38d">RUNNING</text>
 <text x="506" y="691.5" fill="#5fd38d">on</text>
 <text x="533" y="691.5" fill="#5fd38d">pool-a/pool-a-1-gziey</text>
-<text x="47" y="710.5" fill="#6e7681">20s</text>
+<text x="47" y="710.5" fill="#8a8a8a">20s</text>
 <text x="101" y="710.5" fill="#87d7ff">support/router-1</text>
 <text x="299" y="710.5" fill="#5fd38d">RESUMING</text>
 <text x="380" y="710.5" fill="#5fd38d">→</text>
@@ -612,9 +612,9 @@
 <text x="416" y="710.5" fill="#5fd38d">RUNNING</text>
 <text x="497" y="710.5" fill="#5fd38d">on</text>
 <text x="524" y="710.5" fill="#5fd38d">pool-a/pool-a-0-fplln</text>
-<text x="47" y="729.5" fill="#6e7681">…</text>
-<text x="65" y="729.5" fill="#6e7681">130</text>
-<text x="101" y="729.5" fill="#6e7681">more</text>
+<text x="47" y="729.5" fill="#8a8a8a">…</text>
+<text x="65" y="729.5" fill="#8a8a8a">130</text>
+<text x="101" y="729.5" fill="#8a8a8a">more</text>
 <text x="29" y="786.5" fill="#1c2128">&lt;pulse&gt;</text>
 </g>
 </svg>

@@ -71,7 +71,7 @@
 <text x="776" y="121.5" fill="#c9d1d9">Clear</text>
 <text x="1091" y="121.5" fill="#ffaf00">|_\_\__,_|\__\___/__/</text>
 <text x="20" y="140.5" fill="#ffaf00">Substrate:</text>
-<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.0</text>
+<text x="119" y="140.5" fill="#ffffff" font-weight="700">v1.0.1</text>
 <text x="479" y="140.5" fill="#0087ff">&lt;↑↓</text>
 <text x="515" y="140.5" fill="#0087ff">pgup/pgdn&gt;</text>
 <text x="614" y="140.5" fill="#c9d1d9">Scroll</text>
@@ -86,8 +86,8 @@
 <text x="254" y="159.5" fill="#ffffff" font-weight="700">·</text>
 <text x="272" y="159.5" fill="#ffffff" font-weight="700">1</text>
 <text x="290" y="159.5" fill="#ffffff" font-weight="700">crash</text>
-<text x="479" y="159.5" fill="#6e7681">&lt;←→&gt;</text>
-<text x="524" y="159.5" fill="#6e7681">Sideways</text>
+<text x="479" y="159.5" fill="#8a8a8a">&lt;←→&gt;</text>
+<text x="524" y="159.5" fill="#8a8a8a">Sideways</text>
 <text x="686" y="159.5" fill="#0087ff">&lt;shift+s&gt;</text>
 <text x="776" y="159.5" fill="#c9d1d9">Source</text>
 <text x="20" y="178.5" fill="#ffaf00">Status:</text>
@@ -104,7 +104,7 @@
 <text x="29" y="216.5" fill="#0087ff">Autoscroll:</text>
 <text x="128" y="216.5" fill="#87ff5f" font-weight="700">On</text>
 <text x="164" y="216.5" fill="#0087ff">FullScreen:</text>
-<text x="263" y="216.5" fill="#6e7681">Off</text>
+<text x="263" y="216.5" fill="#8a8a8a">Off</text>
 <text x="308" y="216.5" fill="#0087ff">Timestamps:</text>
 <text x="407" y="216.5" fill="#87ff5f" font-weight="700">On</text>
 <text x="443" y="216.5" fill="#0087ff">Wrap:</text>
